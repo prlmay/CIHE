@@ -1,0 +1,261 @@
+.header-block {
+  width: 1039px;
+  margin: 100px auto 0;
+  text-align: center;
+}
+.header-block h2 {
+  margin-bottom: 40px;
+  font-family: "Poppins";
+  font-weight: 700;
+  font-size: 45px;
+  line-height: 49.5px;
+  letter-spacing: 0%;
+  text-align: center;
+  vertical-align: middle;
+  text-transform: capitalize;
+}
+.header-block h2 ~ p {
+  font-family: "Poppins";
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 153%;
+  text-align: center;
+  color: #000000;
+}
+.header-block h2 + p > span {
+  color: #267dd4;
+  font-family: "Poppins";
+  font-weight: 700;
+  font-size: 20px;
+  line-height: 49.5px;
+  text-align: center;
+  text-transform: capitalize;
+}
+.header-block h2 + p + p {
+  margin-top: 16px;
+}
+.block2 {
+  margin-top: 65px;
+  text-align: center;
+}
+.block2 h2 {
+  font-family: "Poppins";
+  font-weight: 700;
+  font-size: 45px;
+  line-height: 49.5px;
+  text-align: center;
+  text-transform: capitalize;
+  color: #0e2a46;
+}
+.block2 ul {
+  width: 965px;
+  height: 392px;
+  text-align: center;
+  display: inline-block;
+  margin-top: 50px;
+}
+.block2 ul li:nth-child(1),
+.block2 ul li:nth-child(4) {
+  list-style-type: none;
+}
+.block2 ul li {
+  font-family: "Poppins";
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 153%;
+  text-align: center;
+  color: #000000;
+}
+.main-block {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: stretch;
+  gap: 21px 68px;
+  width: 80%;
+  margin: 120px auto 0;
+}
+.how {
+  margin: 120px auto 144px;
+  width: 840px;
+}
+@media (max-width: 1215px) {
+  .header-block {
+    width: 1039px;
+    margin: 100px auto 0;
+  }
+
+  .header-block h2 {
+    font-size: 45px;
+    line-height: 49.5px;
+    margin-bottom: 40px;
+  }
+
+  .header-block h2 ~ p {
+    font-size: 20px;
+  }
+
+  .header-block h2 + p > span {
+    font-size: 20px;
+    line-height: 49.5px;
+  }
+
+  .header-block h2 + p + p {
+    margin-top: 16px;
+  }
+
+  .block2 {
+    margin-top: 65px;
+  }
+
+  .block2 h2 {
+    font-size: 45px;
+    line-height: 49.5px;
+  }
+
+  .block2 ul {
+    width: 965px;
+    height: 392px;
+    margin-top: 50px;
+  }
+
+  .block2 ul li {
+    font-size: 18px;
+  }
+
+  .main-block {
+    width: 80%;
+    margin: 120px auto 0;
+    gap: 21px 50px;
+    justify-content: center;
+  }
+}
+@media (max-width: 1100px) {
+  .header-block {
+    width: 96%;
+  }
+}
+@media(max-width: 1000px) {
+  .block2 ul {
+    width: 100%;
+  }
+}
+@media (max-width: 992px) {
+  .header-block {
+    width: 90%;
+    margin: 80px auto 0;
+  }
+
+  .header-block h2 {
+    font-size: 40px;
+  }
+
+  .block2 h2 {
+    font-size: 40px;
+  }
+
+  .block2 ul {
+    margin-top: 40px;
+  }
+
+  .main-block {
+    width: 85%;
+    margin: 80px auto 0;
+    gap: 21px 50px;
+  }
+
+  .how {
+    margin: 80px auto;
+    width: 759px;
+  }
+}
+@media(max-width: 950px) {
+  .header-block  {
+        padding: 0 15px;
+    }
+    .block2 {
+      padding: 0 15px;
+    }
+}
+@media (max-width: 780px) {
+  .how {
+    width: 85%;
+  }
+}
+@media (max-width: 768px) {
+  .header-block h2 {
+    font-size: 36px;
+    margin-bottom: 30px;
+  }
+
+  .header-block h2 ~ p {
+    font-size: 17px;
+  }
+
+  .block2 h2 {
+    font-size: 36px;
+  }
+
+  .block2 ul li {
+    font-size: 16px;
+  }
+
+  .main-block {
+    justify-content: space-between;
+    gap: 30px;
+  }
+      .header-block {
+        width: 98%;
+      }
+}
+@media(max-width: 600px) {
+  .block2 h2 {
+    font-size: 33px;
+  }
+}
+@media(max-width: 550px) {
+  .header-block h2 ~ p ,
+  .block2 ul li {
+    font-size: 15px;
+  }
+}
+@media(max-width: 480px ){
+  .block2 h2 {
+    font-size: 28px;
+    line-height: 40px;
+  }
+  .how {
+    width: 97%;
+  }
+}
+@media(max-width: 450px) {
+  .header-block h2 ~ p,
+  .block2 ul li {
+    font-size: 13px;
+  }
+}
+@media (max-width: 400px) {
+  .header-block h2 {
+    font-size: 24px;
+  }
+
+  .block2 h2 {
+    font-size: 24px;
+  }
+
+  .block2 ul li {
+    font-size: 14px;
+    text-align: left;
+    margin-left: 20px;
+  }
+
+  .main-block {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+@media (max-width: 332px) {
+  .how {
+    width: 95%;
+  }
+}

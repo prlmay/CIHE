@@ -1,0 +1,24 @@
+<section class="scholarship">
+    <div class="left-content-block">
+        <div class="title">
+            <h2>
+                {{"scholarship.title" | translate}}
+            </h2>
+            <span></span>
+        </div>
+        <div class="learning-description">
+            <ul>
+                <li *ngFor="let item of scholarship">
+                    <img src="../../../assets/images/mark.png"/>
+                    <p>{{`${item.descript}` | translate}}</p>
+                </li>
+            </ul>
+        </div>
+    </div>
+    <div class="images-block">
+        <img src="../../../assets/images/scholarship-img1.png" class="img1" alt="images">
+        <img src="../../../assets/images/scholarship-img2.png" class="img2" alt="images">
+        <img src="../../../assets/images/scholarship-img3.png" class="img3" alt="images">
+        <span></span>
+    </div>
+</section>

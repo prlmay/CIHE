@@ -1,0 +1,145 @@
+.column {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+.title {
+  width: 900px;
+  height: 120px;
+  margin: 120px auto 73px;
+}
+.title h2 {
+  font-family: "Poppins";
+  font-weight: 700;
+  font-size: 45px;
+  line-height: 49.5px;
+  text-align: center;
+  text-transform: capitalize;
+  color: #0e2a46;
+  /* margin-bottom: 73px; */
+}
+.main1 {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: stretch;
+  width: 100%;
+  justify-content: center;
+  gap: 37px;
+  padding-top: 27px;
+}
+.main1-responsive {
+  display: none;
+  flex-wrap: wrap;
+  align-items: stretch;
+  width: 100%;
+  justify-content: center;
+  gap: 37px;
+  padding-top: 27px;
+}
+.main2 {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: stretch;
+  gap: 21px 68px;
+  width: 80%;
+  margin: 120px auto 0;
+}
+.responsive {
+  display: none;
+}
+@media(max-width: 1850px) {
+  .main2 {
+    width: 85%;
+  }
+}
+@media (max-width: 1700px) {
+  .main1 {
+    display: none;
+  }
+
+  .main1-responsive {
+    display: inline-block;
+    width: 100%;
+    /* display: flex; */
+    
+  }
+  .flex {
+    display: flex;
+    justify-content: space-around;
+    width: 100%;
+    margin-top: 50px;
+    overflow: hidden;
+  }
+  .width {
+    width: fit-content;
+  }
+}
+@media (max-width: 1370px) {
+  .width {
+    width: 97%;
+  }
+  }
+@media (max-width: 1200px) {
+  .main1 {
+    gap: 20px;
+  }
+}
+@media (max-width: 1422px) {
+  .main2 {
+    width: 95%;
+    justify-content: center;
+  }
+}
+@media (max-width: 1130px) {
+  .title {
+    width: 85%;
+    height: 170px;
+  }
+}
+@media(max-width: 950px) {
+.block {
+    width: 95%;
+  }
+}
+@media (max-width: 900px) {
+  .title h2 {
+    font-size: 37px;
+  }
+}
+@media (max-width: 650px) {
+  .title {
+    height: auto;
+    margin-bottom: 30px;
+  }
+  .title h2 {
+    font-size: 35px;
+  }
+  
+}
+@media (max-width: 580px) {
+  .title h2 {
+    font-size: 32px;
+  }
+}
+@media (max-width: 565px) {
+  .title h2 {
+    font-size: 30px;
+  }
+}
+@media (max-width: 500px) {
+  .width {
+    width: 95vw;
+    display: flex;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+  }
+  .title {
+        width: 97%;
+  }
+  .title h2 {
+    font-size: 27px;
+    line-height: 40px;
+  }
+}

@@ -1,0 +1,21 @@
+<section class="academic">
+    <div class="left-content-block">
+        <div class="prior-learning-title">
+            <h2>
+                {{"home-academic.title" | translate}}
+            </h2>
+            <span></span>
+        </div>
+        <div class="prior-learning-description">
+            <p *ngFor="let item of academic">
+                {{ `${item.description}` | translate}}
+            </p>
+        </div>
+    </div>
+    <div class="images">
+        <span class="des1"></span>
+        <img src="../../../assets/images/home-academic-img1.png" class="img1" alt="image">
+        <img src="../../../assets/images/home-academic-img2.png" class="img2" alt="image">
+        <span class="des2"></span>
+    </div>
+</section>

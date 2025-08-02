@@ -1,0 +1,12 @@
+
+<section [ngClass]="{ active: active === true }">
+  <div class="block">
+    <img src="{{ blockData.icon }}" alt="" />
+    <h3>
+      {{ `${blockData.title}` | translate }}
+    </h3>
+    <p>
+      {{ `${blockData.description}` | translate }}
+    </p>
+  </div>
+</section>

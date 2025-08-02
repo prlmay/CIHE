@@ -1,0 +1,231 @@
+section.academic {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 157px;
+  height: 1017px;
+}
+section.academic .left-content-block {
+  width: 743px;
+}
+.left-content-block .prior-learning-title h2 {
+  font-family: "Poppins";
+  font-weight: 700;
+  font-size: 45px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #0e2a46;
+}
+.left-content-block .prior-learning-title h2 + span {
+  background-image: url("../../../assets/images/home-academic-line.png");
+  width: 264px;
+  height: 25px;
+  display: inline-block;
+  margin-top: 6px;
+}
+.left-content-block .prior-learning-description {
+  margin-top: 75px;
+  height: 649px;
+}
+.left-content-block .prior-learning-description p {
+  font-family: "Poppins";
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 137%;
+  letter-spacing: 0%;
+  padding: 16px 8px;
+  color: #000000;
+}
+.academic .images {
+  position: relative;
+  padding-top: 134px;
+}
+.academic .images .des1,
+.academic .images .des2 {
+  background-image: url("../../../assets/images/home-academic-des.png");
+  width: 161px;
+  height: 152px;
+  position: absolute;
+  z-index: -1;
+}
+.academic .images .des1 {
+  top: 93px;
+  left: -40px;
+}
+.academic .images .des2 {
+  top: 646px;
+  left: 370px;
+}
+.academic .images .img1 {
+  width: 490px;
+  height: 625px;
+  border-radius: 25px;
+}
+.academic .images .img2 {
+  width: 378px;
+  height: 317px;
+  position: absolute;
+  z-index: 2;
+  top: 545px;
+  left: -95px;
+}
+@media (max-width: 1600px) {
+  section.academic .left-content-block {
+    width: 40%;
+  }
+  .left-content-block .prior-learning-title h2 {
+    font-size: 40px;
+  }
+  .left-content-block .prior-learning-description p {
+    font-size: 17px;
+    padding: 8px;
+  }
+  .academic .images .img1 {
+    width: 435px;
+    height: auto;
+  }
+  .left-content-block .prior-learning-description {
+    margin-top: 40px;
+  }
+  .academic .images .img2 {
+    width: 333px;
+    height: auto;
+  }
+  .academic .images .des2 {
+    top: 575px;
+    left: 315px;
+  }
+}
+@media (max-width: 1350px) {
+  .academic .images .img2 {
+    width: 290px;
+    top: 43%;
+    left: -80px;
+  }
+  .academic .images .img1 {
+    width: 363px;
+  }
+  .academic .images .des2 {
+    top: 48%;
+    left: inherit;
+    right: -13%;
+  }
+  .left-content-block .prior-learning-title h2 {
+    font-size: 30px;
+  }
+  section.academic .left-content-block {
+    width: 43%;
+  }
+}
+@media (max-width: 1200px) {
+  section.academic .left-content-block {
+    width: 47%;
+  }
+}
+@media (max-width: 1100px) {
+  section.academic .left-content-block {
+    width: 45%;
+  }
+  .left-content-block .prior-learning-description p {
+    font-size: 16px;
+    padding: 6px;
+  }
+  .academic .images .img1 {
+    width: 340px;
+  }
+
+  .academic .images .des2 {
+    top: 45%;
+  }
+  .academic .images .img2 {
+    width: 255px;
+    top: 39%;
+    left: -72px;
+  }
+  .left-content-block .prior-learning-title h2 + span {
+    width: 209px;
+    background-size: contain;
+  }
+}
+@media (max-width: 970px) {
+  section.academic {
+    flex-direction: column;
+    align-items: center;
+    height: auto;
+  }
+  section.academic .left-content-block {
+    width: 90%;
+  }
+  .left-content-block .prior-learning-description {
+    height: auto;
+  }
+  .academic .images {
+    padding-top: 70px;
+    padding-bottom: 80px;
+  }
+  .academic .images .des2 {
+    top: 67%;
+  }
+  .academic .images .des1 {
+    top: 30px;
+  }
+  .academic .images .img2 {
+    top: 54%;
+  }
+}
+@media (max-width: 550px) {
+  .left-content-block .prior-learning-title h2 {
+    font-size: 25px;
+    text-align: center;
+  }
+  .prior-learning-title {
+    text-align: center;
+  }
+  .left-content-block .prior-learning-description p {
+    font-size: 14px;
+  }
+  .academic .images .img1 {
+    width: 50vw;
+  }
+  .academic .images .img2 {
+    width: 35vw;
+  }
+  .academic .images .des2 {
+    top: 61%;
+  }
+}
+@media (max-width: 460px) {
+  .academic .images .des2 {
+    top: 56%;
+    width: 116px;
+    height: 124px;
+    background-size: contain;
+  }
+  .academic .images .des1 {
+    width: 116px;
+    height: 124px;
+    background-size: contain;
+    top: 40px;
+  }
+}
+@media (max-width: 370px) {
+  .left-content-block .prior-learning-description p {
+    font-size: 13px;
+  }
+}
+@media (max-width: 340px) {
+  .academic .images .des1,
+  .academic .images .des1 {
+    width: 100px;
+    height: 110px;
+  }
+  .academic .images .des1 {
+    top: 50px;
+    left: -25px;
+  }
+  .academic .images .des2 {
+    top: 52%;
+  }
+  .left-content-block .prior-learning-title h2 {
+    font-size: 22px;
+  }
+}

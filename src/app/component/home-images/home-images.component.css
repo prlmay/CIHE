@@ -1,0 +1,113 @@
+.images {
+  display: flex;
+  justify-content: space-evenly;
+}
+.images .imagesBlock {
+  width: 338px;
+  height: 364px;
+  /* top: 997px;
+    left: 156px; */
+  border-radius: 25px;
+  padding: 0 15px 0 28px;
+  position: relative;
+  top: -59px;
+  background-size: cover !important;
+}
+.images .imagesBlock:nth-child(1) {
+  background-position-y: -60px !important;
+}
+.images .imagesBlock:nth-child(2),
+.images .imagesBlock:nth-child(3) {
+  background-position-x: -100px !important;
+}
+.imagesBlock p {
+  font-family: "Poppins";
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #ffffff;
+  position: absolute;
+  bottom: 35px;
+}
+@media (max-width: 1400px) {
+  .images .imagesBlock {
+    width: 295px;
+  }
+}
+@media (max-width: 1210px) {
+  .images .imagesBlock {
+    width: 280px;
+    height: 310px;
+  }
+}
+@media (max-width: 1135px) {
+  .images .imagesBlock {
+    width: 250px;
+    height: 295px;
+  }
+  .imagesBlock p {
+    font-size: 16px;
+  }
+}
+@media (max-width: 1020px) {
+  .images .imagesBlock {
+    width: 200px;
+    height: 245px;
+  }
+}
+@media (max-width: 830px) {
+  .images .imagesBlock {
+    width: 180px;
+    height: 225px;
+    padding: 0 5px 0 5px;
+  }
+  .imagesBlock p {
+    font-size: 13px;
+  }
+}
+@media (max-width: 730px) {
+  .images .imagesBlock {
+    width: 160px;
+    height: 205px;
+  }
+  .imagesBlock p {
+    font-size: 12px;
+  }
+}
+@media (max-width: 650px) {
+  .images .imagesBlock {
+    width: 140px;
+    height: 200px;
+  }
+}
+@media (max-width: 650px) {
+  .images .imagesBlock {
+    width: 140px;
+    height: 200px;
+  }
+}
+@media (max-width: 575px) {
+  .images {
+    width: 100%;
+  }
+  .images .imagesBlock:nth-child(2) {
+    display: none;
+  }
+  .images .imagesBlock {
+    width: 30%;
+  }
+}
+@media (max-width: 500px) {
+  .images .imagesBlock:nth-child(1) {
+    background-position-y: -3% !important;
+  }
+}
+@media (max-width: 430px) {
+  .images .imagesBlock:nth-child(3) {
+    display: none;
+  }
+  .images .imagesBlock {
+    width: 40%;
+  }
+}

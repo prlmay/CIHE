@@ -1,0 +1,110 @@
+<div class="form">
+  <form [formGroup]="form" (ngSubmit)="submit()">
+    <div
+      class="error-message"
+      *ngIf="form.get('name')?.invalid && form.get('name')?.touched"
+    >
+      <span *ngIf="form.get('name')?.errors?.['required']">
+       {{"form.span" | translate}}
+      </span>
+    </div>
+  <label for="name">
+    {{"form.f-name" | translate}} <br>
+        <input
+        type="text"
+        formControlName="name" id="name"
+        placeholder="{{'placeholder.f-name' | translate}}"
+        [class.invalid]="form.get('name')?.invalid && form.get('name')?.touched"
+      />
+     <mat-icon class="done">done</mat-icon>
+  </label>
+    
+  <div
+      class="error-message"
+      *ngIf="form.get('l_name')?.invalid && form.get('l_name')?.touched"
+    >
+      <span *ngIf="form.get('l_name')?.errors?.['required']">
+       {{"form.span" | translate}}
+      </span>
+    </div>
+<label for="l_name">
+  {{"form.l-name" | translate}} <br>
+    <input
+      type="text"
+      formControlName="l_name"
+        placeholder="{{'placeholder.l-name' | translate}}"
+      id="l_name"
+      [class.invalid]="
+        form.get('l_name')?.invalid && form.get('l_name')?.touched
+      "
+    />
+   <mat-icon class="done">done</mat-icon>
+</label>
+    
+    <div
+      class="error-message"
+      *ngIf="form.get('tel')?.invalid && form.get('tel')?.touched"
+    >
+      <span *ngIf="form.get('tel')?.errors?.['required']">
+        {{"form.span" | translate}}
+      </span>
+    </div>
+   <label for="tel">
+    {{"form.phone" | translate}} <br>
+     <input
+      type="tel"
+      formControlName="tel"
+      id="tel"
+      placeholder="{{'placeholder.phone' | translate}}"
+      [class.invalid]="form.get('tel')?.invalid && form.get('tel')?.touched"
+    />
+     <mat-icon class="done">done</mat-icon>
+   </label>
+    
+    <div
+      class="error-message"
+      *ngIf="form.get('email')?.invalid && form.get('email')?.touched"
+    >
+      <span *ngIf="form.get('email')?.errors?.['required']">
+        {{"form.span" | translate}}
+      </span>
+    </div>
+    <label for="email">
+      {{"form.email" | translate}} <br>
+      <input
+      type="email"
+      id="email"
+      formControlName="email"
+      placeholder="{{'placeholder.email' | translate}}"
+      [class.invalid]="form.get('email')?.invalid && form.get('email')?.touched"
+    />
+       <mat-icon class="done">done</mat-icon>
+    </label>
+    
+    <div
+      class="error-message"
+      *ngIf="form.get('message')?.invalid && form.get('message')?.touched"
+    >
+      <span *ngIf="form.get('message')?.errors?.['required']">
+        {{"form.span" | translate}}
+      </span>
+    </div>
+    <label for="message">
+      {{"form.message" | translate}} <br>
+      <textarea
+      formControlName="message"
+      id="message"
+      placeholder="{{'placeholder.message' | translate}}"
+      [class.invalid]="
+        form.get('message')?.invalid && form.get('message')?.touched
+      "
+    ></textarea>
+       <mat-icon class="done">done</mat-icon>
+    </label>
+    
+
+    <div class="btn">
+      <app-button [buttonText]="content" [buttonType]="'submit'"></app-button>
+    </div>
+  </form>
+</div>

@@ -1,0 +1,61 @@
+<section class="strive">
+  <div class="left-block">
+    <div class="blocks" *ngFor="let item of strive">
+      <div class="block-header">
+        <img src="../../../assets/images/mark.png" alt="images" />
+        <h3>
+          {{ `${item.title}` | translate }}
+        </h3>
+      </div>
+      <ul style="list-style-position: inside">
+        <li *ngFor="let des of item.des">
+          {{ `${des}` | translate }}
+        </li>
+      </ul>
+    </div>
+  </div>
+  <div class="right-block">
+    <div class="core-value">
+      <h4>
+        {{"strive-right-block.h4" | translate}}
+      </h4>
+      <img src="../../../assets/images/arrow.png" alt="images" />
+    </div>
+    <h2>
+      {{"strive-right-block.h2" | translate}}
+    </h2>
+    <h3>
+      {{"strive-right-block.h3_1" | translate}}
+    </h3>
+    <h3>
+     {{"strive-right-block.h3_2" | translate}}
+    </h3>
+    <p>
+      {{"strive-right-block.p_1" | translate}}
+    </p>
+    <p>
+      {{"strive-right-block.p_2" | translate}}
+    </p>
+    <p>
+      {{"strive-right-block.p_3" | translate}}
+    </p>
+    <p>
+      {{"strive-right-block.p_4" | translate}}
+    </p>
+    <p>
+      {{"strive-right-block.p_5" | translate}}
+    </p>
+
+    <div class="contact">
+      <app-button
+        [buttonText]="content"
+        [navigateTo]="'/contact'"
+        [buttonType]="'primary'"
+        [arrow]="true"
+        padding="0"
+      >
+        
+      </app-button>
+    </div>
+  </div>
+</section>

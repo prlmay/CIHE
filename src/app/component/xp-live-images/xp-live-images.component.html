@@ -1,0 +1,7 @@
+<div class="images">
+    <span class="before"></span>
+    <div class="imagesBlock" *ngFor="let item of images"
+        [style.background]="'url(/img/' + item.images + ')'">
+    </div>
+    <span class="after"></span>
+</div>

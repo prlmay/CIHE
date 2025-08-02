@@ -1,1 +1,21 @@
-/* You can add global styles to this file, and also import other style files */
+@import url('./assets/fonts/Inter-PlUsTr/stylesheet.css');
+@import url('./assets/fonts/Poppins/stylesheet.css');
+@import url('./assets/fonts/Sora/stylesheet.css');
+@import url('./assets/fonts/PlusJakartaSans/stylesheet.css');
+@import url('./assets/fonts/Epilogue/stylesheet.css');
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+    font-style: normal;
+    background-repeat: no-repeat;
+}
+.container {
+    width: 98%;
+    margin: 0 auto;
+}
+a {
+    text-decoration-line: none;
+}
+html, body { height: 100%; }
+body { margin: 0; font-family: Roboto, "Helvetica Neue", sans-serif; }

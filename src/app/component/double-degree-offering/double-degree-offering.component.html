@@ -1,0 +1,22 @@
+<section class="offering">
+  <div class="header">
+    <h3>
+      {{ "double-degree-main.h3" | translate }}
+    </h3>
+    <h2>
+      {{ "double-degree-main.h2" | translate }}
+    </h2>
+    <h4>
+      {{ "double-degree-main.h4" | translate }}
+    </h4>
+  </div>
+  <div class="main-block">
+    <app-main-block-form
+      *ngFor="let block of blocks"
+      [blockData]="block"
+      [image]="'tv'"
+    >
+    </app-main-block-form>
+    <span></span>
+  </div>
+</section>

@@ -1,0 +1,30 @@
+<footer>
+  <div class="main-block">
+    <app-logo></app-logo>
+    <p>
+     {{"footer.p" | translate}}
+    </p>
+  </div>
+  <div class="pages">
+    <a *ngFor="let item of pages" routerLink="{{ item.link }}">
+      {{ `${item.name}` | translate }}
+    </a>
+  </div>
+  <div class="contact-us">
+    <div class="soc">
+      <a *ngFor="let item of soc" href="{{ item.link }}">
+        <img src="{{ item.images }}" alt="images" />
+      </a>
+    </div>
+    <div class="email">
+      <a *ngFor="let item of email" routerLink={{item.link}}>
+        {{item.write}}
+      </a>
+    </div>
+    <div class="call">
+      <a *ngFor="let item of call" routerLink={{item.link}}>
+        {{item.call}}
+      </a>
+    </div>
+  </div>
+</footer>

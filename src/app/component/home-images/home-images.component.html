@@ -1,0 +1,11 @@
+<section class="images">
+  <div
+    class="imagesBlock"
+    *ngFor="let item of images"
+    [style.background]="'url(/img/' + item.images + ')'"
+  >
+    <p>
+      {{ `${item.descript}` | translate}}
+    </p>
+  </div>
+</section>

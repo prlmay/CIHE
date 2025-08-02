@@ -1,0 +1,14 @@
+<section>
+    <div class="header">
+        <h2>
+            {{"doctoral-main.main-title" | translate}}
+        </h2>
+    </div>
+    <div class="main-block">
+        <app-main-block-form *ngFor="let block of blocks" [blockData]="block" [image]="'book'"></app-main-block-form>
+        <span></span>
+    </div>
+    <div class="how">
+        <app-how-to-apply [p]="p" [p2]="p2"></app-how-to-apply>
+    </div>
+</section>

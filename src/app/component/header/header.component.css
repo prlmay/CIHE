@@ -1,0 +1,22 @@
+.background {
+    background-color: #3B3B3B7D;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    position: absolute;
+    width: 100%;
+}
+@media(max-width: 870px) {
+    .background {
+        justify-content: space-between;
+        padding: 0 30px;
+    }
+    app-lang {
+        display: none;
+    }
+}
+@media(max-width: 400px) {
+    .background {
+        padding: 0 20px;
+    }
+}

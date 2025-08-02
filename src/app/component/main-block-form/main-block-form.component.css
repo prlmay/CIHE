@@ -1,0 +1,153 @@
+.blocks {
+  width: 384px;
+  height: 457px;
+  border-radius: 24px;
+  border: 0.5px solid #b5b5b6cc;
+  background-color: #ecf1fc;
+  padding: 32px 45px 32px 32px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  gap: 40px;
+}
+.blocks .images {
+  margin-bottom: 23px;
+}
+.blocks .images .tv {
+  background-image: url("../../../assets/images/main-block-tv.png");
+  width: 40px;
+  height: 40px;
+  background-size: cover;
+  display: inline-block;
+}
+.blocks .images .book {
+  background-image: url("../../../assets/images/main-block-book.png");
+  width: 40px;
+  height: 40px;
+  background-size: cover;
+  display: inline-block;
+}
+.blocks .images > span {
+  margin-right: 14px;
+}
+.blocks .head h3 {
+  font-family: "Plus Jakarta Sans";
+  font-weight: 600;
+  font-size: 20px;
+  line-height: 32px;
+  color: #1c1c1c;
+}
+.blocks p {
+  font-family: " Plus Jakarta Sans";
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 32px;
+  color: #1c1c1c;
+}
+@media (max-width: 1792px) {
+  .blocks {
+    width: 340px;
+    height: 510px;
+    padding: 32px 22px;
+  }
+}
+@media (max-width: 1595px) {
+  .blocks {
+    width: 310px;
+  }
+  .blocks .head h3 {
+    font-size: 18px;
+  }
+  .blocks .head h3:lang(ger) {
+    font-size: 14px;
+  }
+}
+@media (max-width: 1460px) {
+  .blocks {
+    width: 280px;
+    padding: 32px 18px;
+  }
+  .blocks .images .tv,
+  .blocks .images .book {
+    width: 32px;
+    height: 32px;
+  }
+  .blocks .images .tv + img,
+  .blocks .images .book + img {
+    width: 170px;
+  }
+  .blocks p {
+    font-size: 16px;
+  }
+}
+@media (max-width: 1326px) {
+  .blocks {
+    width: 385px;
+    height: 400px;
+  }
+}
+@media (max-width: 1200px) {
+  .blocks {
+    width: 340px;
+    height: 415px;
+    gap: 10px;
+  }
+}
+@media (max-width: 1065px) {
+  .blocks {
+    width: 300px;
+    height: 450px;
+  }
+}
+@media (max-width: 945px) {
+  .blocks {
+    width: 270px;
+    padding: 25px 12px;
+  }
+  .blocks .head h3 {
+    font-size: 16px;
+  }
+  .blocks p {
+    font-size: 15px;
+    line-height: 30px;
+  }
+  .blocks .images .tv,
+  .blocks .images .book {
+    width: 26px;
+    height: 26px;
+  }
+  .blocks .images .tv + img,
+  .blocks .images .book + img {
+    width: 155px;
+  }
+}
+@media (max-width: 630px) {
+  .blocks {
+    width: 500px;
+    height: auto;
+  }
+}
+@media (max-width: 555px) {
+  .blocks {
+    width: 440px;
+  }
+}
+@media (max-width: 490px) {
+  .blocks {
+    width: 345px;
+  }
+}
+@media (max-width: 385px) {
+  .blocks {
+    width: 305px;
+    gap: 15px;
+  }
+  .blocks .head h3 {
+    font-size: 14px;
+  }
+}
+@media (max-width: 340px) {
+  .blocks {
+    width: 100%;
+  }
+}

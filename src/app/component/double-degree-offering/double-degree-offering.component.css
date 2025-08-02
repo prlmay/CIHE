@@ -1,0 +1,86 @@
+.offering {
+  display: flex;
+  flex-direction: column;
+  margin-top: 99px;
+  margin-bottom: 150px;
+  height: auto;
+}
+.offering .header {
+  width: 835px;
+  margin: 0 auto;
+  text-align: center;
+}
+.offering .header h3 {
+  font-family: "Sora";
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 32px;
+  text-transform: uppercase;
+  color: #ee4248;
+}
+.offering .header h2 {
+  font-family: "Poppins";
+  font-weight: 700;
+  font-size: 45px;
+  line-height: 49.5px;
+  text-transform: capitalize;
+  color: #0e2a46;
+}
+.offering .header h4 {
+  font-family: "Poppins";
+  font-weight: 600;
+  font-size: 18px;
+  line-height: 32.3px;
+  color: #0e2a46;
+}
+.main-block {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  align-items: center;
+  gap: 50px 24px;
+  width: 67%;
+  margin: 0 auto;
+  position: relative;
+  height: 1097px;
+  margin-top: 50px;
+}
+.main-block span {
+  width: 166px;
+  height: 157px;
+  position: absolute;
+  background-image: url("../../../assets/images/home-academic-des.png");
+  z-index: -1;
+  top: 980px;
+  right: -30px;
+}
+@media (max-width: 1326px) {
+  .main-block {
+    height: auto;
+  }
+  .main-block span {
+    display: none;
+  }
+}
+@media (max-width: 950px) {
+  .main-block,
+  .offering .header {
+    width: 80%;
+  }
+}
+@media (max-width: 705px) {
+  .main-block {
+    width: 90%;
+  }
+}
+@media (max-width: 500px) {
+  .offering .header h2  {
+    font-size: 32px;
+  }
+}
+@media (max-width: 380px) {
+  .offering .header h4  {
+    font-size: 16px;
+    line-height: 25px;
+  }
+}

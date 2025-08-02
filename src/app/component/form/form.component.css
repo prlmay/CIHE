@@ -1,0 +1,219 @@
+.form form {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+}
+form label {
+  font-family: "Epilogue";
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 32px;
+  text-align: left;
+  margin-bottom: 15px;
+  position: relative;
+}
+form input,
+form textarea {
+  padding: 20px;
+  font-family: "Sora";
+  font-weight: 400;
+  font-size: 16px;
+  border-radius: 5px;
+  background-color: #ffffff;
+  color: #000000;
+  box-sizing: border-box;
+}
+form input {
+  width: 480px;
+  height: 58px;
+  margin-top: 8px;
+}
+form textarea {
+  width: 480px;
+  height: 184px;
+  resize: none;
+}
+form input::placeholder,
+form textarea::placeholder {
+  font-family: "Sora";
+  font-weight: 400;
+  font-size: 16px;
+  color: #aaaaaa;
+}
+form input:focus,
+form textarea:focus {
+  outline: none;
+  border-color: rgba(93, 64, 55, 1);
+  box-shadow: 0 0 5px rgba(93, 64, 55, 0.3);
+}
+form button:lang(ru) {
+  padding: 7px;
+  font-size: 20px;
+}
+form button:hover {
+  background-color: rgba(93, 64, 55, 1);
+}
+form input.invalid,
+form textarea.invalid {
+  border-color: #ff0000;
+  box-shadow: 0 0 5px rgba(255, 0, 0, 0.3);
+}
+.error-message {
+  color: #ff0000;
+  font-family: "Epilogue";
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 32px;
+  text-align: end;
+  width: 100%;
+  text-align: end;
+}
+.error-message span {
+  position: absolute;
+  right: 285px;
+}
+form .btn {
+  width: 29%;
+}
+form .btn:lang(ger) {
+  width: 37%;
+}
+form button:disabled {
+  background-color: rgba(152, 137, 108, 0.5);
+  cursor: not-allowed;
+}
+.done {
+  position: absolute;
+  right: 15px;
+  top: 55px;
+}
+@media (max-width: 1725px) {
+  .form .btn {
+    width: 36%;
+  }
+}
+@media (max-width: 1475px) {
+  form label {
+    width: 100%;
+  }
+  form label input {
+    width: 100%;
+  }
+  form textarea {
+    width: 100%;
+  }
+  .form .btn:lang(ru),
+  .form .btn:lang(ger) {
+    width:48%;
+  }
+}
+@media (max-width: 1287px) {
+  .form .btn {
+    width: 44%;
+  }
+}
+@media (max-width: 1155px) {
+  .form .btn:lang(ger) {
+    width:50%;
+  }
+}
+@media (max-width: 1150px) {
+  form input::placeholder,
+  form textarea::placeholder {
+    font-size: 14px;
+  }
+  .form .btn {
+    width: 50%;
+  }
+}
+@media (max-width: 1130px) {
+  form input {
+    height: 65px;
+  }
+  .form .btn {
+    width: 25%;
+  }
+  .form .btn:lang(ger) {
+    width: 38%;
+  }
+  .error-message span {
+    right: 18%;
+}
+}
+@media(max-width: 935px) {
+  .form .btn:lang(ru) {
+    width: 30%;
+  }
+}
+@media (max-width: 870px) {
+  .form .btn {
+    width: 30%;
+  }
+}
+@media (max-width: 750px) {
+  .form .btn {
+    width: 37%;
+  }
+}
+@media (max-width: 605px) {
+  .form .btn {
+    width: 44%;
+  }
+}
+@media (max-width: 575px) {
+  form input {
+    height: 55px;
+  }
+  .form .btn:lang(ger) {
+    width: 48%;
+  }
+}
+@media (max-width: 515px) {
+  form input::placeholder,
+  form textarea::placeholder,
+  form input,
+  form textarea {
+    font-size: 12px;
+  }
+  .form .btn {
+    width: 60%;
+  }
+}
+@media (max-width: 455px) {
+  form input::placeholder,
+  form textarea::placeholder,
+  form input,
+  form textarea {
+    font-size: 10px;
+  }
+}
+@media (max-width: 435px)  {
+  form label {
+    font-size: 14px;
+  }
+  form input, form textarea {
+    padding: 10px;
+  }
+}
+@media (max-width: 360px) {
+  form input::placeholder,
+  form textarea::placeholder,
+  form input,
+  form textarea {
+    font-size: 9px;
+  }
+  .form .btn:lang(ger) {
+    width: 53%;
+  }
+}
+@media (max-width: 325px)  {
+  form input::placeholder,
+  form textarea::placeholder,
+  form input,
+  form textarea {
+    font-size: 8px;
+  }
+  .form .btn:lang(ger) {
+    width: 55%;
+  }
+}

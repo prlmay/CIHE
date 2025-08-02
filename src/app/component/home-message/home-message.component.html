@@ -1,0 +1,32 @@
+<section class="message">
+  <div class="left-content-block">
+    <div class="title">
+      <h2>
+        {{ "message.title" | translate }}
+      </h2>
+      <span></span>
+    </div>
+    <div *ngFor="let item of message" class="learning-description">
+      <h3> 
+        {{ `${item.desTitle}` | translate}}
+      </h3>
+      <p>
+        {{ `${item.descript1}` | translate}}
+      </p>
+      <p>
+        {{`${item.descript2}` | translate}}
+      </p>
+      <div class="description-footer">
+        <p>
+          {{ `${item.desFooter}` | translate}}
+        </p>
+        <h4>
+          {{ `${item.author}` | translate}}
+        </h4>
+      </div>
+    </div>
+  </div>
+  <div class="images">
+    <img src="../../../assets/images/home-message-img.png" alt="" />
+  </div>
+</section>

@@ -1,0 +1,83 @@
+.block {
+  width: 286px;
+  padding: 0 11px;
+  height: 327px;
+  border-radius: 20px;
+  border-top-width: 1px;
+  border-top: 1px solid #b5b5b6;
+  box-shadow: 0px 10px 60px 0px #262d7614;
+  padding-top: 35px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+}
+.block:lang(ru) {
+  height: 370px;
+}
+.active {
+  border-bottom: 4px solid #ee4248;
+  border-radius: 25px;
+}
+.show{
+  display: flex;
+}
+.block img {
+  width: 54px;
+  height: 54px;
+  margin-bottom: 15px;
+}
+.block h3 {
+  font-family: "Poppins";
+  font-weight: 600;
+  font-size: 24px;
+  line-height: 57px;
+  text-align: center;
+  color: #0e2a46;
+}
+.block h3 + p {
+  font-family: "Plus Jakarta Sans";
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 32px;
+  text-align: center;
+  color: #5a5a5a;
+}
+@media(max-width: 1330px) {
+  .block {
+    width: 100%;
+  }
+  .block img {
+    width: 50px;
+    height: 50px;
+    margin-bottom: 0;
+  }
+  .block h3 {
+    font-size: 23px;
+  }
+  .block h3 + p {
+    line-height: 30px;
+  }
+  
+  .block:lang(ger) {
+    height: 360px;
+  }
+}
+@media(max-width: 1130px) {
+  .block img {
+    width: 45px;
+    height: 45px;
+  }
+  .block h3 {
+    font-size: 22px;
+  }
+  .block h3 + p {
+    font-size: 15px;
+    line-height: 28px;
+  }
+}
+@media(max-width: 500px) {
+  .block {
+    width: 80vw;
+  }
+}

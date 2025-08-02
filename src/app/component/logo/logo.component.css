@@ -1,0 +1,15 @@
+.logo a > img {
+  width: 172px;
+  height: 81px;
+}
+@media(max-width: 900px) {
+  .logo a img {
+    width: 130px;
+    height: auto;
+  }
+}
+/* @media(max-width: 870px) {
+  .logo a img {
+    width: 115px;
+  }
+} */

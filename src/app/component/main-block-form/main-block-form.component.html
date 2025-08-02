@@ -1,0 +1,15 @@
+<div class="blocks">
+  <div class="head">
+    <div class="images">
+      <span
+        [ngClass]="{
+          tv: image === 'tv',
+          book: image === 'book'
+        }"
+      ></span>
+      <img src="../../../assets/images/degree-off-1_2.png" alt="Image 2" />
+    </div>
+    <h3>{{ `${blockData.title}` | translate }}</h3>
+  </div>
+  <p>{{ `${blockData.description}` | translate }}</p>
+</div>

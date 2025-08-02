@@ -1,0 +1,89 @@
+.background {
+    background-image: url('../../../assets/images/portsmouth-hero-background.jpg');
+    width: 100%;
+    height: 968px;
+    background-size: cover;
+    background-position-y: -200px;
+}
+.background .title {
+    width: 668px;
+    height: 231px;
+    position: absolute;
+    top: 165px;
+    left: 0;
+    right: 0;
+    text-align: center;
+    margin: 0 auto;
+}
+.background .title h1 {
+    font-family: "Poppins";
+font-weight: 700;
+font-size: 45px;
+line-height: 49.5px;
+text-align: center;
+text-transform: capitalize;
+color: #FFFFFF;
+
+}
+.background .title h1 + p {
+    font-family: "Poppins";
+font-weight: 700;
+font-size: 24px;
+line-height: 49.5px;
+text-align: center;
+text-transform: capitalize;
+color: #FFFFFF;
+
+}
+@media(max-width: 1400px) {
+    .background {
+        height: 770px;
+        background-position-y: -100px;
+    }
+}
+@media(max-width: 1305px) {
+    .background {
+        height: 550px; 
+    }
+}
+@media(max-width: 975px) {
+    .background {
+        height: 500px; 
+        background-position-y: -30px;
+    }
+    .background .title {
+        width: 95%;
+        height: auto;
+    }
+}
+@media(max-width: 795px) {
+    .background {
+        height: 400px;
+        background-position-y: 0; 
+    }
+    .background .title h1 {
+        font-size: 40px;
+    }
+    .background .title h1 + p {
+        font-size: 22px;
+    }
+}
+@media(max-width: 570px) {
+    .background .title {
+        top: 130px;
+    }
+    .background .title h1 {
+        font-size: 37px;
+    }
+    .background .title h1 + p {
+        font-size: 20px;
+    }
+}
+@media(max-width: 420px) {
+    .background .title h1 {
+        font-size: 33px;
+    }
+    .background .title h1 + p {
+        font-size: 18px;
+    }
+}

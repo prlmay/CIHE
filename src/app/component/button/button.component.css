@@ -1,0 +1,64 @@
+ button {
+  display: inline-block;
+  width: 100%;
+  height: 100%;
+  border-radius: 36px;
+  
+  font-family: "Poppins";
+  font-weight: 500;
+  font-size: 18px;
+  text-align: center;
+  padding: 16px 8px;
+  cursor: pointer;
+}
+button.primary {
+   background-color: #ff0000;
+   
+  border: 1px solid #00000000;
+  color: #ffffff;
+}
+button.submit {
+   background-color: #ff0000;
+   border-radius: 0;
+  border: 1px solid #00000000;
+  color: #ffffff;
+}
+button.secondary {
+   background-color: #7fffd400;
+  /* color: #333931; */
+  color: #ffffff;
+  border: 1px solid #ffffff;
+}
+button img {
+  width: 58px;
+  height: 58px;
+  position: absolute;
+  right: 0;
+  bottom: 0;
+}
+@media(max-width: 1070px) {
+  button {
+    font-size: 16px;
+    padding: 14px 5px;
+  }
+}
+@media(max-width: 840px) {
+  button {
+font-size: 14px;
+  }
+  button img {
+    width: 49px;
+    height: 49px;
+  }
+}
+@media(max-width: 440px) {
+  button {
+    font-size: 13px;
+  }
+}
+@media(max-width: 385px) {
+  button {
+    font-size: 12px;
+    padding: 10px 2px ;
+  }
+}

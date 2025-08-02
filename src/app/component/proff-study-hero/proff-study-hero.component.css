@@ -1,0 +1,92 @@
+.background {
+  background-image: url("../../../assets/images/professional_study-hero-background.jpg");
+  width: 100%;
+  background-size: cover;
+  background-position-y: -200px;
+  height: 968px;
+}
+.background .title {
+  width: 649px;
+  /* height: 231px; */
+  position: absolute;
+  top: 165px;
+  left: 0;
+  right: 0;
+  margin: 0 auto;
+  text-align: center;
+}
+.background .title h1 {
+  font-family: "Poppins";
+  font-weight: 700;
+  font-size: 45px;
+  line-height: 49.5px;
+  text-align: center;
+  text-transform: capitalize;
+  color: #0e2a46;
+}
+.background .title h1 + p {
+  font-family: Poppins;
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 49.5px;
+  letter-spacing: 0%;
+  text-align: center;
+  vertical-align: middle;
+  text-transform: capitalize;
+  color: #0e2a46;
+}
+@media (max-width: 1270px) {
+  .background {
+    background-position-y: -45px;
+    height: 780px;
+  }
+}
+@media (max-width: 1095px) {
+  .background {
+    height: 660px;
+  }
+}
+@media (max-width: 980px) {
+  .background {
+    background-position-y: 0;
+    height: 590px;
+  }
+}
+@media (max-width: 750px) {
+  .background {
+    height: 480px;
+  }
+  .background .title {
+    width: 90%;
+  }
+}
+@media (max-width: 600px) {
+  .background {
+    height: 425px;
+  }
+  .background .title h1 {
+    font-size: 40px;
+  }
+  .background .title h1 + p {
+    font-size: 22px;
+  }
+}
+@media(max-width: 500px) {
+    .background {
+        background-position-x: -100px;
+    }
+    .background .title h1 {
+        font-size: 35px;
+    }
+}
+@media(max-width: 380px) {
+    .background {
+        height: 390px;
+    }
+    .background .title h1 {
+        font-size: 25px;
+    }
+    .background .title h1 + p {
+        font-size: 17px;
+    }
+}

@@ -1,0 +1,16 @@
+<div class="blocks">
+  <div class="head">
+    <h2>{{ `${blockData.title}` | translate }}</h2>
+  </div>
+  <p *ngIf="blockData.shortDescription">
+    {{ `${blockData.shortDescription}` | translate }}
+  </p>
+  <ul style="list-style-position: inside">
+    <li *ngFor="let item of blockData.lists">
+      {{ `${item}` | translate }}
+    </li>
+  </ul>
+  <p *ngIf="blockData.description">
+    {{ `${blockData.description}` | translate }}
+  </p>
+</div>

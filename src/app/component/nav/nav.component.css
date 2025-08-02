@@ -1,0 +1,228 @@
+nav.desktop-nav {
+  width: 887px;
+  height: 90px;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+}
+.example-tree-progress-bar {
+  margin-left: 30px;
+}
+
+nav a {
+  font-family: "Inter";
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-align: center;
+  color: #ffffff;
+}
+nav div span {
+  font-family: "Inter";
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-align: center;
+  color: #ffffff;
+  cursor: pointer;
+}
+nav .page-dropdown {
+  width: auto;
+  height: auto;
+  position: absolute;
+  /* left: -150px; */
+  background: rgb(255, 255, 255);
+  border-radius: 2px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  list-style: none;
+  padding: 10px 0;
+  margin: 5px 0 0;
+  z-index: 10;
+  animation: dropdown 0.3s ease;
+}
+.page-dropdown li a {
+  padding: 8px 0 8px 5px;
+  display: inline-block;
+  font-size: 1.1rem;
+  color: #333;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+.page-dropdown li:hover {
+  background: #f5e8cc;
+  color: #5a4949;
+}
+@keyframes dropdown {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.mobile-menu {
+  width: auto;
+  height: auto;
+  display: none;
+}
+.mobile-menu ul {
+  list-style-type: none;
+  right: 0;
+  top: 50px;
+  width: 145px;
+}
+.mobile-menu .back-box {
+  position: fixed;
+  z-index: 3;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: transparent;
+  display: flex;
+  transition: 1s;
+  justify-content: flex-end;
+}
+.mobile-menu .back-box .menu-box {
+  width: 330px;
+  height: 100%;
+  padding: 30px 0 0 30px;
+  overflow: auto;
+  background-color: #a5a4a4;
+}
+.mobile-menu nav a {
+  font-family: "Inter";
+  font-weight: 400;
+  font-size: 16px;
+  color: #000000;
+  line-height: 200%;
+  letter-spacing: 0%;
+  vertical-align: bottom;
+} 
+.mobile-menu .soc {
+  margin-top: 15px;
+  margin-bottom: 15px;
+}
+.mobile-menu .soc a > img {
+  margin-right: 15px;
+}
+.mobile-menu button {
+  border: none;
+  background-color: #faebd700;
+}
+.mobile-menu .lang {
+  position: relative;
+}
+.mobile-menu .lang button {
+  font-family: "Crimson Text";
+  font-weight: 400;
+  font-size: 22px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  border: 0;
+  background-color: #f0f8ff00;
+  vertical-align: bottom;
+  color: rgba(255, 255, 255, 1);
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+.menu-box .close {
+  text-align: end;
+    padding-right: 29px;
+}
+nav a.active-link {
+  color: #54296c !important;
+  /* border-bottom: 2px solid #ffd700; */
+}
+mat-tree {
+  background-color: #faf9fd00;
+}
+.mobile-menu .close > button {
+  width: 20px;
+  background-color: #00ffff00;
+  height: 20px;
+  border: none;
+}
+.mobile-menu .lang button img {
+  width: 16px;
+  height: 16px;
+}
+.mobile-menu .lang .lang-dropdown {
+  position: absolute;
+  top: 100%;
+  width: 55px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+.mobile-menu .lang-dropdown li {
+  padding: 5px 5px;
+  font-size: 17px;
+  color: #333;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+.mobile-menu .lang-dropdown li:hover {
+  background: #f5e8cc;
+  color: #5a4949;
+}
+
+@media (max-width: 1200px) {
+  nav.desktop-nav  div span,
+  nav.desktop-nav  a {
+    font-size: 14px;
+  }
+  nav.desktop-nav  .page-dropdown li a {
+    font-size: 0.9rem;
+  }
+  nav.desktop-nav  div span img {
+    width: 16px;
+    height: auto;
+  }
+}
+@media (max-width: 1130px) {
+  nav.desktop-nav  {
+    width: 730px;
+    justify-content: space-around;
+  }
+  nav.desktop-nav  div span,
+  nav.desktop-nav  a {
+    font-size: 13px;
+  }
+}
+@media (max-width: 980px) {
+  nav.desktop-nav  {
+    width: 645px;
+  }
+  nav.desktop-nav  .page-dropdown li a {
+    font-size: 13px;
+  }
+}
+@media (max-width: 870px) {
+  nav.desktop-nav {
+    display: none;
+  }
+  .mobile-menu {
+    display: inline-block;
+  }
+  .mobile-menu nav {
+    justify-content: flex-start;
+    width: 100%;
+    height: 45px;
+  }
+}
+@media (max-width: 500px) {
+  .mobile-menu .back-box .menu-box {
+    width: 250px;
+  }
+}
+@media (max-width: 370px) {
+  .mobile-menu .back-box .menu-box {
+    width: 210px;
+  }
+}

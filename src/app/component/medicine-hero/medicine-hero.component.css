@@ -1,0 +1,62 @@
+.background {
+  background-image: url("../../../assets/images/medicine-hero-background.jpg");
+  width: 100%;
+  height: 968px;
+  background-size: cover;
+  background-position-y: -200px;
+}
+.background .title {
+  width: 287px;
+  position: absolute;
+  top: 165px;
+  margin: 0 auto;
+  text-align: center;
+  left: 0;
+  right: 0;
+}
+.background .title h1 {
+  font-family: "Poppins";
+  font-weight: 700;
+  font-size: 45px;
+  line-height: 49.5px;
+  text-align: center;
+  text-transform: capitalize;
+  color: #FFFFFF;
+}
+.background .title h1 + p {
+  font-family: "Poppins";
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 49.5px;
+  text-align: center;
+  text-transform: capitalize;
+  color: #FFFFFF;
+}
+@media(max-width: 1200px) {
+  .background {
+    height: 710px; 
+    background-position-y: 0;
+  }
+}
+@media(max-width: 530px) {
+  .background {
+    height: 500px; 
+  }
+  .background .title h1 {
+    font-size: 40px;
+  }
+  .background .title h1 + p{
+    font-size: 22px;
+  }
+}
+@media(max-width: 530px) {
+  .background {
+    height: 450px; 
+  }
+  .background .title h1 {
+    font-size: 38px;
+  }
+  .background .title h1 + p{
+    font-size: 20px;
+  }
+}

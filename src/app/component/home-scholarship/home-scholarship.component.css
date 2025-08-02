@@ -1,0 +1,172 @@
+section.scholarship {
+  display: flex;
+  justify-content: space-evenly;
+  margin-top: 161px;
+  /* gap: 127px; */
+}
+section.scholarship .left-content-block {
+  width: 804px;
+  height: auto;
+}
+.left-content-block .title h2 {
+  font-family: "Poppins";
+  font-weight: 700;
+  font-size: 45px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #0e2a46;
+}
+.left-content-block .title h2 + span {
+  background-image: url("../../../assets/images/home-hero-line.png");
+  width: 264px;
+  height: 25px;
+  display: inline-block;
+}
+.left-content-block .learning-description {
+  margin-top: 81px;
+}
+.left-content-block .learning-description ul {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 43px;
+}
+.left-content-block .learning-description ul li {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 25px;
+}
+.left-content-block .learning-description ul > li > p {
+  font-family: "Poppins";
+  font-weight: 400;
+  font-size: 18px;
+  letter-spacing: 0%;
+  color: #000000;
+}
+.scholarship .images-block {
+  position: relative;
+  padding-top: 50px;
+  width: min-content;
+}
+.scholarship .images-block .img1 {
+  width: 239px;
+  height: 216px;
+  border-radius: 10px;
+  margin-right: 19px;
+}
+.scholarship .images-block .img2 {
+  width: 169px;
+  height: 169px;
+  border-radius: 10px;
+}
+.scholarship .images-block .img3 {
+  width: 485px;
+  height: 338px;
+  border-radius: 10px;
+  margin-top: 18px;
+}
+.scholarship .images-block .img3 + span {
+  background-image: url("../../../assets/images/home-academic-des.png");
+  position: absolute;
+  width: 166px;
+  height: 157px;
+  left: 328px;
+  top: 65px;
+  z-index: -1;
+}
+@media (max-width: 1400px) {
+  section.scholarship .left-content-block {
+    width: 50%;
+  }
+  .left-content-block .learning-description ul > li > p {
+    font-size: 16px;
+  }
+  .left-content-block .title h2 {
+    font-size: 40px;
+  }
+  .left-content-block .title h2 + span {
+    width: 190px;
+    background-size: contain;
+  }
+  .left-content-block .learning-description ul li {
+    gap: 10px;
+  }
+}
+@media (max-width: 1150px) {
+  .left-content-block .learning-description ul li img {
+    width: 28px;
+  }
+  .left-content-block .learning-description {
+    margin-top: 30px;
+  }
+  .scholarship .images-block .img1 {
+    width: 210px;
+    height: auto;
+    margin-right: 15px;
+  }
+  .scholarship .images-block .img2 {
+    width: 155px;
+    height: auto;
+  }
+  .scholarship .images-block .img3 {
+    width: 431px;
+    height: auto;
+  }
+  .scholarship .images-block .img3 + span {
+    left: 60%;
+  }
+  .left-content-block .learning-description ul {
+    gap: 21px;
+  }
+  .left-content-block .learning-description ul > li > p {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 900px) {
+  section.scholarship {
+    flex-direction: column;
+    padding: 0 30px;
+    align-items: center;
+  }
+  section.scholarship .left-content-block {
+    width: 95%;
+  }
+  .left-content-block .learning-description ul li {
+    align-items: flex-start;
+  }
+}
+@media (max-width: 500px) {
+  .scholarship .images-block .img3 {
+    width: 83vw;
+  }
+  .scholarship .images-block .img1 {
+    width: 40vw;
+  }
+  .scholarship .images-block .img2 {
+    width: 29vw;
+  }
+  .scholarship .images-block .img3 + span {
+    width: 120px;
+    height: 120px;
+    background-size: contain;
+  }
+  section.scholarship {
+    padding: 0 10px;
+  }
+  .left-content-block .learning-description ul > li > p {
+    font-size: 13px;
+  }
+  .left-content-block .title h2 {
+    font-size: 34px;
+  }
+}
+@media (max-width: 370px) {
+  .scholarship .images-block .img3 + span {
+    width: 95px;
+    height: 85px;
+    background-size: cover;
+  }
+}

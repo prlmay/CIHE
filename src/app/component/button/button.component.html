@@ -1,0 +1,11 @@
+<button
+  (click)="navigate()"
+  [ngClass]="{
+    primary: buttonType === 'primary',
+    secondary: buttonType === 'secondary',
+    submit: buttonType === 'submit'
+  }"
+>
+  {{ `${buttonText}`  | translate }}
+  <img src="../../../assets/images/arrow-right.png" alt="images" *ngIf="arrow == true" [ngStyle]="paddingStyle"/>
+</button>

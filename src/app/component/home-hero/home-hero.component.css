@@ -1,0 +1,200 @@
+.background {
+  background-image: url("../../../assets/images/hero-back.png");
+  background-attachment: fixed;
+  background-size: cover;
+  width: 100%;
+  height: 1056px;
+}
+.background .container {
+  width: 99%;
+  text-align: center;
+  padding-top: 414px;
+}
+.background .title {
+  width: 100%;
+  height: 226px;
+}
+.background .title h1 {
+  font-family: "Poppins";
+  font-weight: 800;
+  font-size: 75px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-align: center;
+  color: #ffffff;
+}
+.background .des {
+  width: 582px;
+  height: 60px;
+  margin: 5px auto 63px;
+}
+.background .des p {
+  font-family: "Poppins";
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-align: center;
+  color: #ffffff;
+}
+.background .des p + span {
+  background-image: url("../../../assets/images/home-hero-line.png");
+  width: 264px;
+  height: 25px;
+  position: absolute;
+  /* top: 513px;
+  left: 1155px; */
+  top: 490px;
+  right: 330px;
+}
+.background .contact {
+  display: inline-block;
+  width: 214px;
+  border-radius: 36px;
+  font-size: 18px;
+  text-align: center;
+}
+@media (max-width: 1580px) {
+  .background .des p + span {
+    right: 220px;
+  }
+}
+@media (max-width: 1500px) {
+  .background .des p + span {
+    right: 170px;
+  }
+}
+@media (max-width: 1440px) {
+  .background .des p + span {
+    right: 140px;
+  }
+}
+@media (max-width: 1370px) {
+  .background .des p + span {
+    right: 100px;
+  }
+}
+@media (max-width: 1280px) {
+  .background .des p + span {
+    right: 55px;
+  }
+}
+@media (max-width: 1180px) {
+  .background .des p + span {
+    right: 10px;
+  }
+  .background .title h1 {
+    font-size: 70px;
+  }
+  .background .title {
+  height: auto;
+}
+}
+@media (max-width: 1060px) {
+  .background .des p + span {
+    top: 475px;
+  }
+  .background .title h1 {
+    font-size: 64px;
+  }
+}
+@media (max-width: 970px) {
+  .background .title h1 {
+    font-size: 54px;
+    line-height: 150%;
+  }
+  .background .des p + span {
+    width: 245px;
+    top: 490px;
+  }
+}
+@media (max-width: 865px) {
+  .background .title h1 {
+    font-size: 45px;
+    line-height: 180%;
+  }
+  .background .des p + span {
+    width: 180px;
+    right: 45px;
+  }
+}
+@media (max-width: 760px) {
+  .background .des p + span {
+    right: 10px;
+  }
+}
+@media (max-width: 700px) {
+  .background {
+    height: 840px;
+  }
+  .background .container {
+    padding-top: 250px;
+  }
+  .background .title h1 {
+    font-size: 39px;
+  }
+  .background .des p + span {
+    width: 160px;
+    top: 312px;
+  }
+}
+@media (max-width: 600px) {
+  .background .title h1 {
+    font-size: 35px;
+  }
+  .background .des {
+    width: 100%;
+    height: auto;
+  }
+  .background .des p + span {
+    width: 150px;
+    height: 13px;
+    background-size: contain;
+  }
+}
+@media (max-width: 535px) {
+  .background .title h1 {
+    font-size: 30px;
+  }
+  .background .des p + span {
+    width: 132px;
+    right: 0;
+    top: 300px;
+  }
+}
+@media (max-width: 475px) {
+  .background .title h1 {
+    font-size: 26px;
+  }
+  .background .des p {
+    font-size: 17px;
+  }
+  .background .des p + span {
+    width: 100px;
+    right: 22px;
+    top: 290px;
+  }
+
+}
+@media (max-width: 400px) {
+  .background .title h1 {
+    font-size: 23px;
+  }
+}
+@media (max-width: 370px) {
+  .background .des p + span {
+    right: 0;
+  }
+}
+@media (max-width: 347px) {
+  .background .des p + span {
+    right: inherit;
+    left: 6%;
+    top: 330px;
+  }
+}
+@media(max-width: 305px) {
+  .background .des p + span {
+    left: 4%;
+  }
+}

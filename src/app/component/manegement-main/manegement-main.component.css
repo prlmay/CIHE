@@ -1,0 +1,15 @@
+.how {
+  margin: 100px auto 171px;
+  width: 835px;
+}
+@media (max-width: 880px) {
+  .how {
+    width: 90%;
+    margin-bottom: 90px;
+  }
+}
+@media (max-width: 600px) {
+  .how {
+    width: 97%;
+  }
+}

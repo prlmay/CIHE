@@ -1,0 +1,49 @@
+<section class="header-block">
+  <h2>
+    {{"xp-live-main-header.h2" | translate}}
+  </h2>
+  <p>
+    <span>
+        {{"xp-live-main-header.span" | translate}}
+    </span> 
+    {{"xp-live-main-header.p1" | translate}}
+  </p>
+  <p>
+    {{"xp-live-main-header.p2" |translate}}
+  </p>
+</section>
+<app-xp-live-images></app-xp-live-images>
+<section class="block2">
+    <h2>
+        {{"xp-live-main.main-title" | translate}}
+    </h2>
+    <ul style="list-style-position: inside;">
+        <li>
+            {{"xp-live-main.li1" | translate}}
+        </li>
+        <li>
+            {{"xp-live-main.li2" | translate}}
+        </li>
+        <li>
+             {{"xp-live-main.li3" | translate}}
+        </li>
+        <li>
+            {{"xp-live-main.li4" | translate}}
+        </li>
+        <li>
+             {{"xp-live-main.li5" | translate}}
+        </li>
+        <li>
+            {{"xp-live-main.li6" | translate}}
+        </li>
+        <li>
+            {{"xp-live-main.li7" | translate}}
+        </li>
+    </ul>
+</section>
+<div class="main-block">
+    <app-main-content-block *ngFor="let block of blocks" [blockData]="block"></app-main-content-block>
+</div>
+<div class="how">
+  <app-how-to-apply [p]='p' [p2]="p2" [p3]="p3"></app-how-to-apply>
+</div>

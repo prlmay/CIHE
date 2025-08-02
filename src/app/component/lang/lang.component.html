@@ -1,0 +1,14 @@
+<div class="lang">
+  <button (click)="toggleLangDropdown()">
+    <span>{{ selectedLanguage }}</span>
+    <img
+      src="../../../assets/images/vector.png"
+      alt="Dropdown arrow"
+    />
+  </button>
+  <ul class="lang-dropdown" *ngIf="isLangDropdownOpen">
+    <li *ngFor="let lang of languages" (click)="selectLanguage(lang)">
+      {{ lang }}
+    </li>
+  </ul>
+</div>

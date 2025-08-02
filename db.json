@@ -1,0 +1,1612 @@
+{
+  "footerPage": [
+    {
+      "id": 1,
+      "name": "footer.link1",
+      "link": "/"
+    },
+    {
+      "id": 2,
+      "name": "footer.link2",
+      "link": "/double-degree"
+    },
+    {
+      "id": 3,
+      "name": "footer.link3",
+      "link": "/programs"
+    },
+    {
+      "id": 4,
+      "name": "footer.link4",
+      "link": "/faq"
+    },
+    {
+      "id": 5,
+      "name": "footer.link5",
+      "link": "/collaboration"
+    },
+    {
+      "id": 6,
+      "name": "footer.link6",
+      "link": "/contact"
+    }
+  ],
+  "social": [
+    {
+      "id": 1,
+      "images": "../../../assets/images/viber.png",
+      "link": "https://www.viber.com/en/",
+      "name": "Viber"
+    },
+    {
+      "id": 2,
+      "images": "../../../assets/images/instagram.png",
+      "link": "https://www.instagram.com/",
+      "name": "Instagram"
+    },
+    {
+      "id": 3,
+      "images": "../../../assets/images/telegram.png",
+      "link": "https://web.telegram.org/",
+      "name": "Telegram"
+    }
+  ],
+  "email": [
+    {
+      "id": 1,
+      "link": "mailto:cihe@gmail.com",
+      "write": "cihe@gmail.com"
+    }
+  ],
+  "call": [
+    {
+      "id": 1,
+      "link": "tel:+123456789",
+      "call": "+123 456 789"
+    }
+  ],
+  "nav": [
+    {
+      "id": 1,
+      "name": "Programs",
+      "child": [
+        {
+          "id": 1,
+          "name": "Engineering",
+          "link": "/engineering"
+        },
+        {
+          "id": 2,
+          "name": "Manegement",
+          "link": "/manegement"
+        },
+        {
+          "id": 3,
+          "name": "Medicine",
+          "link": "/medicine"
+        },
+        {
+          "id": 4,
+          "name": "Law",
+          "link": "/law"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Professional Study",
+      "link": "/professionalStudy"
+    },
+    {
+      "id": 3,
+      "name": "Collaboration",
+      "child": [
+        {
+          "id": 1,
+          "name": "XPEDIOLIVES",
+          "link": "/xp-live"
+        },
+        {
+          "id": 2,
+          "name": "U. OF PORTSMOUTH",
+          "link": "/portsmouth"
+        },
+        {
+          "id": 3,
+          "name": "Cass Paris",
+          "link": "/cassParis"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Double Degree",
+      "link": "/double-degree"
+    },
+    {
+      "id": 5,
+      "name": "Doctoral",
+      "link": "/doctoral"
+    },
+    {
+      "id": 6,
+      "name": "FAQ",
+      "link": "/faq"
+    },
+    {
+      "id": 7,
+      "name": "Contact Us",
+      "link": "/contact"
+    }
+  ],
+  "home-academic-description": [
+    {
+      "id": 1,
+      "description": "home-academic.description1"
+    },
+    {
+      "id": 2,
+      "description": "home-academic.description2"
+    },
+    {
+      "id": 3,
+      "description": "home-academic.description3"
+    },
+    {
+      "id": 4,
+      "description": "home-academic.description4"
+    },
+    {
+      "id": 5,
+      "description": "home-academic.description5"
+    },
+    {
+      "id": 6,
+      "description": "home-academic.description6"
+    }
+  ],
+  "scholarship": [
+    {
+      "id": 1,
+      "descript": "scholarship.descript1"
+    },
+    {
+      "id": 2,
+      "descript": "scholarship.descript2"
+    },
+    {
+      "id": 3,
+      "descript": "scholarship.descript3"
+    },
+    {
+      "id": 4,
+      "descript": "scholarship.descript4"
+    },
+    {
+      "id": 5,
+      "descript": "scholarship.descript5"
+    }
+  ],
+  "message": [
+    {
+      "id": 1,
+      "desTitle": "message.desTitle",
+      "descript1": "message.descript1",
+      "descript2": "message.descript2",
+      "desFooter": "message.desFooter",
+      "author": "message.author"
+    }
+  ],
+  "strive-blocks": [
+    {
+      "id": 1,
+      "title": "striveLeftBlock.title1",
+      "des": [
+        "striveLeftBlock.descript1",
+        " striveLeftBlock.descript2"
+      ]
+    },
+    {
+      "id": 2,
+      "title": "striveLeftBlock.title2",
+      "des": [
+        "striveLeftBlock.descript3",
+        "striveLeftBlock.descript4"
+      ]
+    },
+    {
+      "id": 3,
+      "title": "striveLeftBlock.title3",
+      "des": [
+        "striveLeftBlock.descript5",
+        "striveLeftBlock.descript6"
+      ]
+    },
+    {
+      "id": 4,
+      "title": "striveLeftBlock.title4",
+      "des": [
+        "striveLeftBlock.descript7",
+        "striveLeftBlock.descript8",
+        "striveLeftBlock.descript9"
+      ]
+    }
+  ],
+  "home-images": [
+    {
+      "id": 1,
+      "images": "../../../assets/images/home-images1.jpg",
+      "descript": "images.descript1"
+    },
+    {
+      "id": 2,
+      "images": "../../../assets/images/home-images2.jpg",
+      "descript": "images.descript2"
+    },
+    {
+      "id": 3,
+      "images": "../../../assets/images/home-images3.jpg",
+      "descript": "images.descript3"
+    },
+    {
+      "id": 4,
+      "images": "../../../assets/images/home-images4.jpg",
+      "descript": "images.descript4"
+    }
+  ],
+  "contact-us": [
+    {
+      "id": 1,
+      "images": "../../../assets/images/contact-location.png",
+      "link_name": "GENEVA: Place de la Fusterie 12, Geneva, 1204. SWITZERLAND.",
+      "link": "address:GENEVA: Place de la Fusterie 12, Geneva, 1204. SWITZERLAND.",
+      "name": "contact-Us.name1"
+    },
+    {
+      "id": 2,
+      "images": "../../../assets/images/contact-tel.png",
+      "link_name": "1-346-755-1453",
+      "link": "tel:1-346-755-1453",
+      "name": "contact-Us.name2"
+    },
+    {
+      "id": 3,
+      "images": "../../../assets/images/contact-email.png",
+      "link_name": "CIHE.AdmissionOffice@counsellor.com",
+      "link": "mailto:CIHE.AdmissionOffice@counsellor.com",
+      "name": "contact-Us.name3"
+    }
+  ],
+  "contact-social": [
+    {
+      "id": 1,
+      "images": "../../../assets/images/cont-fb.png",
+      "link": "https://www.facebook.com/"
+    },
+    {
+      "id": 2,
+      "images": "../../../assets/images/cont-inst.png",
+      "link": "https://www.instagram.com/"
+    },
+    {
+      "id": 3,
+      "images": "../../../assets/images/cont-pint.png",
+      "link": "https://www.pinterest.com/"
+    },
+    {
+      "id": 4,
+      "images": "../../../assets/images/cont-tw.png ",
+      "link": "https://x.com/"
+    }
+  ],
+  "faq-left": [
+    {
+      "id": 1,
+      "title": "faq-main.title1",
+      "description": "faq-main.description"
+    },
+    {
+      "id": 2,
+      "title": "faq-main.title2",
+      "description": "faq-main.description"
+    },
+    {
+      "id": 3,
+      "title": "faq-main.title3",
+      "description": "faq-main.description"
+    },
+    {
+      "id": 4,
+      "title": "faq-main.title4",
+      "description": "faq-main.description"
+    },
+    {
+      "id": 5,
+      "title": "faq-main.title5",
+      "description": "faq-main.description"
+    },
+    {
+      "id": 6,
+      "title": "faq-main.title6",
+      "description": "faq-main.description"
+    }
+  ],
+  "xp-live-images": [
+    {
+      "id": 1,
+      "images": "../../../assets/images/xp-live-img1.jpg"
+    },
+    {
+      "id": 2,
+      "images": "../../../assets/images/xp-live-img2.jpg"
+    },
+    {
+      "id": 3,
+      "images": "../../../assets/images/xp-live-img3.jpg"
+    }
+  ],
+  "how-paris": [
+    {
+      "id": 1,
+      "title": "how-paris.title1",
+      "lists": [
+        "how-paris.li1",
+        "how-paris.li2",
+        "how-paris.li3",
+        "how-paris.li4",
+        "how-paris.li5",
+        "how-paris.li6"
+      ],
+      "link": "how-paris.link1"
+    },
+    {
+      "id": 2,
+      "title": "how-paris.title2",
+      "lists": [
+        "how-paris.li2_1",
+        "how-paris.li2_2",
+        "how-paris.li2_3",
+        "how-paris.li2_4",
+        "how-paris.li2_5",
+        "how-paris.li2_6"
+      ],
+      "link": "how-paris.link2"
+    }
+  ],
+  "how-eng": [
+    {
+      "id": 1,
+      "title": "how-eng.title",
+      "lists": [
+        "how-eng.li1",
+        "how-eng.li2",
+        "how-eng.li3",
+        "how-eng.li4",
+        "how-eng.li5",
+        "how-eng.li6"
+      ]
+    }
+  ],
+  "engineering": {
+    "category": [
+      {
+        "id": 1,
+        "icon": "../../../assets/images/block1_icon1.png",
+        "mainTitle": "engineering-category.mainTitle1",
+        "title": "engineering-category.title1",
+        "description": "engineering-category.description1"
+      },
+      {
+        "id": 2,
+        "icon": "../../../assets/images/block1_icon1.png",
+        "mainTitle": "engineering-category.mainTitle2",
+        "title": "engineering-category.title2",
+        "description": "engineering-category.description2"
+      },
+      {
+        "id": 3,
+        "icon": "../../../assets/images/block1_icon3.png",
+        "mainTitle": "engineering-category.mainTitle3",
+        "title": "engineering-category.title3",
+        "description": "engineering-category.description3"
+      },
+      {
+        "id": 4,
+        "icon": "../../../assets/images/block1_icon4.png",
+        "mainTitle": "engineering-category.mainTitle4",
+        "title": "engineering-category.title4",
+        "description": "engineering-category.description4"
+      },
+      {
+        "id": 5,
+        "icon": "../../../assets/images/block1_icon1.png",
+        "mainTitle": "engineering-category.mainTitle5",
+        "title": "engineering-category.title5",
+        "description": "engineering-category.description5"
+      }
+    ],
+    "description": [
+      {
+        "id": 1,
+        "cateoryId": 1,
+        "content": [
+          {
+            "id": 1,
+            "title": "engineering-description.title1_1",
+            "shortDescription": "engineering-description.shortDescription1_1",
+            "lists": [
+              "engineering-description.lists1_1"
+            ]
+          },
+          {
+            "id": 2,
+            "title": "engineering-description.title1_2",
+            "lists": [
+              "engineering-description.lists1_2_1",
+              "engineering-description.lists1_2_2"
+            ],
+            "description": "engineering-description.description1_2"
+          },
+          {
+            "id": 3,
+            "title": "engineering-description.title1_3",
+            "lists": [
+              "engineering-description.lists1_3"
+            ]
+          },
+          {
+            "id": 4,
+            "title": "engineering-description.title1_4",
+            "lists": [
+              "engineering-description.lists1_4"
+            ]
+          },
+          {
+            "id": 5,
+            "title": "engineering-description.title1_5",
+            "shortDescription": "engineering-description.shortDescription1_5",
+            "lists": [
+              "engineering-description.lists1_5_1",
+              "engineering-description.lists1_5_2",
+              "engineering-description.lists1_5_3",
+              "engineering-description.lists1_5_4",
+              "engineering-description.lists1_5_5",
+              "engineering-description.lists1_5_6",
+              "engineering-description.lists1_5_7",
+              "engineering-description.lists1_5_8"
+            ],
+            "description": "engineering-description.description1_5"
+          },
+          {
+            "id": 6,
+            "title": "engineering-description.title1_6",
+            "shortDescription": "engineering-description.shortDescription1_6",
+            "lists": [
+              "engineering-description.lists1_6_1",
+              "engineering-description.lists1_6_2",
+              "engineering-description.lists1_6_3",
+              "engineering-description.lists1_6_4",
+              "engineering-description.lists1_6_5"
+            ],
+            "description": "engineering-description.description1_6"
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "categoryId": 2,
+        "content": [
+          {
+            "id": 1,
+            "title": "engineering-description.title2_1",
+            "lists": ["engineering-description.lists2_1"],
+            "description": "engineering-description.description2_1"
+          },
+          {
+            "id": 2,
+            "title": "engineering-description.title2_2",
+            "lists": ["engineering-description.lists2_2"]
+          },
+          {
+            "id": 3,
+            "title": "engineering-description.title2_3",
+            "lists": [
+              "engineering-description.lists2_3_1",
+              "engineering-description.lists2_3_2"
+            ]
+          },
+          {
+            "id": 4,
+            "title": "engineering-description.title2_4",
+            "lists": [
+              "engineering-description.lists2_4_1",
+              "engineering-description.lists2_4_2"
+            ]
+          },
+          {
+            "id": 5,
+            "title": "engineering-description.title2_5",
+            "lists": [
+              "engineering-description.lists2_5"
+            ]
+          },
+          {
+            "id": 6,
+            "title": "engineering-description.title2_6",
+            "lists": [
+              "engineering-description.lists2_6_1",
+              "engineering-description.lists2_6_2"
+            ]
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "categoryId": 3,
+        "content": [
+          {
+            "id": 1,
+            "title": "engineering-description.title3_1",
+            "lists": ["engineering-description.lists3_1"]
+          },
+          {
+            "id": 2,
+            "title": "engineering-description.title3_2",
+            "lists": [
+              "engineering-description.lists3_2_1",
+              "engineering-description.lists3_2_2",
+              "engineering-description.lists3_2_3"
+            ]
+          },
+          {
+            "id": 3,
+            "title": "engineering-description.title3_3",
+            "lists": [
+              "engineering-description.lists3_3_1",
+              "engineering-description.lists3_3_2"
+            ]
+          },
+          {
+            "id": 4,
+            "title": "engineering-description.title3_4",
+            "lists": [
+              "engineering-description.lists3_4_1",
+              "engineering-description.lists3_4_2"
+            ]
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "categoryId": 4,
+        "content": [
+          {
+            "id": 1,
+            "title": "engineering-description.title4_1",
+            "lists": ["engineering-description.lists4_1"]
+          },
+          {
+            "id": 2,
+            "title": "engineering-description.title4_2",
+            "lists": ["engineering-description.lists4_2"]
+          },
+          {
+            "id": 3,
+            "title": "engineering-description.title4_3",
+            "lists": [
+              "engineering-description.lists4_3"
+            ]
+          },
+          {
+            "id": 4,
+            "title": "engineering-description.title4_4",
+            "lists": [
+              "engineering-description.lists4_4"
+            ]
+          },
+          {
+            "id": 5,
+            "title": "engineering-description.title4_5",
+            "lists": [
+              "engineering-description.lists4_5"
+            ]
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "categoryId": 5,
+        "content": [
+          {
+            "id": 1,
+            "title": "engineering-description.title5_1",
+            "lists": ["engineering-description.lists5_1"]
+          },
+          {
+            "id": 2,
+            "title": "engineering-description.title5_2",
+            "lists": ["engineering-description.lists5_2"]
+          },
+          {
+            "id": 3,
+            "title": "engineering-description.title5_3",
+            "lists": [
+              "engineering-description.lists5_3"
+            ]
+          },
+          {
+            "id": 4,
+            "title": "engineering-description.title5_4",
+            "lists": [
+              "engineering-description.lists5_4"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "medicine": {
+    "category": [
+      {
+        "id": 1,
+        "icon": "../../../assets/images/medical-icon1.png",
+        "mainTitle": "medicine-category.mainTitle1",
+        "title": "medicine-category.title1",
+        "description": "medicine-category.description1"
+      },
+      {
+        "id": 2,
+        "icon": "../../../assets/images/medical-icon2.png",
+        "mainTitle": "medicine-category.mainTitle2",
+        "title": "medicine-category.title2",
+        "description": "medicine-category.description2"
+      },
+      {
+        "id": 3,
+        "icon": "../../../assets/images/medical-icon3.png",
+        "mainTitle": "medicine-category.mainTitle3",
+        "title": "medicine-category.title3",
+        "description": "medicine-category.description3"
+      }
+    ],
+    "description": [
+      {
+        "id": 1,
+        "categoryId": 1,
+        "content": [
+          {
+            "id": 1,
+            "title": "medicine-description.title1_1",
+            "lists": [
+              "medicine-description.lists1_1_1",
+              "medicine-description.lists1_1_2",
+              "medicine-description.lists1_1_3"
+            ]
+          },
+          {
+            "id": 2,
+            "title": "medicine-description.title1_2",
+            "lists": [
+              "medicine-description.lists1_2_1",
+              "medicine-description.lists1_2_2"
+            ]
+          },
+          {
+            "id": 3,
+            "title": "medicine-description.title1_3",
+            "lists": [
+              "medicine-description.lists1_3_1",
+              "medicine-description.lists1_3_2"
+            ]
+          },
+          {
+            "id": 4,
+            "title": "medicine-description.title1_4",
+            "lists": [
+              "medicine-description.lists1_4_1",
+              "medicine-description.lists1_4_2"
+            ]
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "categoryId": 2,
+        "content": [
+          {
+            "id": 1,
+            "title": "medicine-description.title2_1",
+            "lists": [
+              "medicine-description.lists2_1_1",
+              "medicine-description.lists2_1_2"
+            ]
+          },
+          {
+            "id": 2,
+            "title": "medicine-description.title2_2",
+            "lists": [
+              "medicine-description.lists2_2"
+            ]
+          },
+          {
+            "id": 3,
+            "title": "medicine-description.title2_3",
+            "lists": [
+              "medicine-description.lists2_3"
+            ]
+          },
+          {
+            "id": 4,
+            "title": "medicine-description.title2_4",
+            "lists": [
+              "medicine-description.lists2_4"
+            ]
+          },
+          {
+            "id": 5,
+            "title": "medicine-description.title2_5",
+            "shortDescription": "medicine-description.shortDescription2_5",
+            "lists": [
+              "medicine-description.lists2_5_1",
+              "medicine-description.lists2_5_2",
+              "medicine-description.lists2_5_3",
+              "medicine-description.lists2_5_4",
+              "medicine-description.lists2_5_5",
+              "medicine-description.lists2_5_6",
+              "medicine-description.lists2_5_7",
+              "medicine-description.lists2_5_8",
+              "medicine-description.lists2_5_9"
+            ],
+            "description": "medicine-description.description2_5"
+          },
+          {
+            "id": 6,
+            "title": "medicine-description.title2_6",
+            "lists": [
+              "medicine-description.lists2_6_1",
+              "medicine-description.lists2_6_2",
+              "medicine-description.lists2_6_3",
+              "medicine-description.lists2_6_4"
+            ]
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "categoryId": 3,
+        "content": [
+          {
+            "id": 1,
+            "title": "medicine-description.title3_1",
+            "lists": [
+              "medicine-description.lists3_1_1"
+            ]
+          },
+          {
+            "id": 2,
+            "title": "medicine-description.title3_2",
+            "lists": [
+              "medicine-description.lists3_2_1",
+              "medicine-description.lists3_2_2"
+            ]
+          },
+          {
+            "id": 3,
+            "title": "medicine-description.title3_3",
+            "lists": [
+              "medicine-description.lists3_3_1",
+              "medicine-description.lists3_3_2"
+            ]
+          },
+          {
+            "id": 4,
+            "title": "medicine-description.title3_4",
+            "lists": [
+              "medicine-description.lists3_4_1",
+              "medicine-description.lists3_4_2",
+              "medicine-description.lists3_4_3"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "law": {
+    "category": [
+      {
+        "id": 1,
+        "icon": "../../../assets/images/law-icon-1.png",
+        "mainTitle": "law-category.mainTitle1",
+        "title": "law-category.title1",
+        "description": "law-category.description1"
+      },
+      {
+        "id": 2,
+        "icon": "../../../assets/images/law-icon-2.png",
+        "mainTitle": "law-category.mainTitle2",
+        "title": "law-category.title2",
+        "description": "law-category.description2"
+      }
+    ],
+    "description": [
+      {
+        "id": 1,
+        "categoryId": 1,
+        "content": [
+          {
+            "id": 1,
+            "title": "law-description.title1_1",
+            "lists": [
+              "law-description.lists1_1_1",
+              "law-description.lists1_1_2"
+            ]
+          },
+          {
+            "id": 2,
+            "title": "law-description.title1_2",
+            "lists": [
+              "law-description.lists1_2_1",
+              "law-description.lists1_2_2",
+              "law-description.lists1_2_3",
+              "law-description.lists1_2_4"
+            ]
+          },
+          {
+            "id": 3,
+            "title": "law-description.title1_3",
+            "lists": [
+              "law-description.lists1_3"
+            ]
+          },
+          {
+            "id": 4,
+            "title": "law-description.title1_4",
+            "lists": [
+              "law-description.lists1_4"
+            ]
+          },
+          {
+            "id": 5,
+            "title": "law-description.title1_5",
+            "lists": [
+              "law-description.lists1_5_1",
+              "law-description.lists1_5_2"
+            ]
+          },
+          {
+            "id": 6,
+            "title": "law-description.title1_6",
+            "lists": [
+              "law-description.lists1_6_1",
+              "law-description.lists1_6_2"
+            ]
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "categoryId": 2,
+        "content": [
+          {
+            "id": 1,
+            "title": "law-description.title2_1",
+            "lists": [
+              "law-description.lists2_1_1",
+              "law-description.lists2_1_2",
+              "law-description.lists2_1_3"
+            ]
+          },
+          {
+            "id": 2,
+            "title": "law-description.title2_2",
+            "lists": [
+              "law-description.lists2_2_1",
+              "law-description.lists2_2_2",
+              "law-description.lists2_2_3",
+              "law-description.lists2_2_4"
+            ]
+          },
+          {
+            "id": 3,
+            "title": "law-description.title2_3",
+            "lists": [
+              "law-description.lists2_3"
+            ]
+          },
+          {
+            "id": 4,
+            "title": "law-description.title2_4",
+            "lists": [
+              "law-description.lists2_4"
+            ]
+          },
+          {
+            "id": 5,
+            "title": "law-description.title2_5",
+            "shortDescription": "law-description.shortDescription2_5",
+            "lists": [
+              "law-description.lists2_5"
+            ]
+          },
+          {
+            "id": 6,
+            "title": "law-description.title2_6",
+            "lists": [
+              "law-description.lists2_6_1",
+              "law-description.lists2_6_2"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "manegement": {
+    "category": [
+      {
+        "id": 1,
+        "icon": "../../../assets/images/manegement-icon-1.png",
+        "mainTitle": "manegement-category.mainTitle1",
+        "title": "manegement-category.title1",
+        "description": "manegement-category.description1"
+      },
+      {
+        "id": 2,
+        "icon": "../../../assets/images/manegement-icon-2.png",
+        "mainTitle": "manegement-category.mainTitle2",
+        "title": "manegement-category.title2",
+        "description": "manegement-category.description2"
+      },
+      {
+        "id": 3,
+        "icon": "../../../assets/images/manegement-icon-3.png",
+        "mainTitle": "manegement-category.mainTitle3",
+        "title": "manegement-category.title3",
+        "description": "manegement-category.description3"
+      },
+      {
+        "id": 4,
+        "icon": "../../../assets/images/manegement-icon-4.png",
+        "mainTitle": "manegement-category.mainTitle4",
+        "title": "manegement-category.title4",
+        "description": "manegement-category.description4"
+      },
+      {
+        "id": 5,
+        "icon": "../../../assets/images/manegement-icon-5.png",
+        "mainTitle": "manegement-category.mainTitle5",
+        "title": "manegement-category.title5",
+        "description": "manegement-category.description5"
+      }
+    ],
+    "description": [
+      {
+        "id": 1,
+        "categoryId": 1,
+        "content": [
+          {
+            "id": 1,
+            "title": "manegement-description.title1_1",
+            "lists": [
+              "manegement-description.lists1_1"
+            ]
+          },
+          {
+            "id": 2,
+            "title": "manegement-description.title1_2",
+            "lists": [
+              "manegement-description.lists1_2_1",
+              "manegement-description.lists1_2_2",
+              "manegement-description.lists1_2_3",
+              "manegement-description.lists1_2_4"
+            ]
+          },
+          {
+            "id": 3,
+            "title": "manegement-description.title1_3",
+            "lists": [
+              "manegement-description.lists1_3_1",
+              "manegement-description.lists1_3_2",
+              "manegement-description.lists1_3_3"
+            ]
+          },
+          {
+            "id": 4,
+            "title": "manegement-description.title1_4",
+            "description": "manegement-description.description1_4"
+          },
+          {
+            "id": 5,
+            "title": "manegement-description.title1_5",
+            "description": "manegement-description.description1_5"
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "categoryId": 2,
+        "content": [
+          {
+            "id": 1,
+            "title": "manegement-description.title2_1",
+            "lists": [
+              "manegement-description.lists2_1"
+            ]
+          },
+          {
+            "id": 2,
+            "title": "manegement-description.title2_2",
+            "lists": [
+              "manegement-description.lists2_2_1",
+              "manegement-description.lists2_2_2",
+              "manegement-description.lists2_2_3",
+              "manegement-description.lists2_2_4"
+            ]
+          },
+          {
+            "id": 3,
+            "title": "manegement-description.title2_3",
+            "lists": [
+              "manegement-description.lists2_3_1",
+              "manegement-description.lists2_3_2"
+            ]
+          },
+          {
+            "id": 4,
+            "title": "manegement-description.title2_4",
+            "description": "manegement-description.description2_4"
+          },
+          {
+            "id": 5,
+            "title": "manegement-description.title2_5",
+            "description": "manegement-description.description2_5"
+          },
+          {
+            "id": 6,
+            "title": "manegement-description.title2_6",
+            "description": "manegement-description.description2_6"
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "categoryId": 3,
+        "content": [
+          {
+            "id": 1,
+            "title": "manegement-description.title3_1",
+            "lists": [
+              "manegement-description.lists3_1_1",
+              "manegement-description.lists3_1_2",
+              "manegement-description.lists3_1_3"
+            ]
+          },
+          {
+            "id": 2,
+            "title": "manegement-description.title3_2",
+            "lists": [
+              "manegement-description.lists3_2"
+            ]
+          },
+          {
+            "id": 3,
+            "title": "manegement-description.title3_3",
+            "lists": [
+              "manegement-description.lists3_3_1",
+              "manegement-description.lists3_3_2"
+            ]
+          },
+          {
+            "id": 4,
+            "title": "manegement-description.title3_4",
+            "description": "manegement-description.description3_4"
+          },
+          {
+            "id": 5,
+            "title": "manegement-description.title3_5",
+            "lists":[
+              "manegement-description.lists3_5_1",
+              "manegement-description.lists3_5_2",
+              "manegement-description.lists3_5_3"
+            ]
+          },
+          {
+            "id": 6,
+            "title": "manegement-description.title3_6",
+            "lists": [
+              "manegement-description.lists3_6_1",
+              "manegement-description.lists3_6_2",
+              "manegement-description.lists3_6_3",
+              "manegement-description.lists3_6_4"
+            ]
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "categoryId": 4,
+        "content": [
+          {
+            "id": 1,
+            "title": "manegement-description.title4_1",
+            "lists": [
+              "manegement-description.lists4_1"
+            ]
+          },
+          {
+            "id": 2,
+            "title": "manegement-description.title4_2",
+            "lists": [
+              "manegement-description.lists4_2"
+            ]
+          },
+          {
+            "id": 3,
+            "title": "manegement-description.title4_3",
+            "lists": [
+              "manegement-description.lists4_3"
+            ]
+          },
+          {
+            "id": 4,
+            "title": "manegement-description.title4_4",
+            "description": "manegement-description.description4_4"
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "categoryId": 5,
+        "content": [
+          {
+            "id": 1,
+            "title": "manegement-description.title5_1",
+            "lists": [
+              "manegement-description.lists5_1_1",
+              "manegement-description.lists5_1_2"
+            ]
+          },
+          {
+            "id": 2,
+            "title": "manegement-description.title5_2",
+            "lists": [
+              "manegement-description.lists5_2_1",
+              "manegement-description.lists5_2_2",
+              "manegement-description.lists5_2_3"
+            ]
+          },
+          {
+            "id": 3,
+            "title": "manegement-description.title5_3",
+            "lists": [
+              "manegement-description.lists5_3_1",
+              "manegement-description.lists5_3_2"
+            ]
+          },
+          {
+            "id": 4,
+            "title": "manegement-description.title5_4",
+            "lists": [
+              "manegement-description.lists5_4_1",
+              "manegement-description.lists5_4_2",
+              "manegement-description.lists5_4_3"
+            ]
+          },
+          {
+            "id": 5,
+            "title": "manegement-description.title5_5",
+            "lists": [
+              "manegement-description.lists5_5_1",
+              "manegement-description.lists5_5_2"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "professional-study": {
+    "category": [
+      {
+        "id": 1,
+        "icon": "../../../assets/images/proff-study-img1.png",
+        "mainTitle": "professional-study-category.mainTitle1",
+        "title": "professional-study-category.title1",
+        "description": "professional-study-category.description1"
+      },
+      {
+        "id": 2,
+        "icon": "../../../assets/images/proff-study-img2.png",
+        "mainTitle": "professional-study-category.mainTitle2",
+        "title": "professional-study-category.title2",
+        "description": "professional-study-category.description2"
+      },
+      {
+        "id": 3,
+        "icon": "../../../assets/images/proff-study-img3.png",
+        "mainTitle": "professional-study-category.mainTitle3",
+        "title": "professional-study-category.title3",
+        "description": "professional-study-category.description3"
+      },
+      {
+        "id": 4,
+        "icon": "../../../assets/images/proff-study-img4.png",
+        "mainTitle": "professional-study-category.mainTitle4",
+        "title": "professional-study-category.title4",
+        "description": "professional-study-category.description4"
+      }
+    ],
+    "description": [
+      {
+        "id": 1,
+        "categoryId": 1,
+        "content": [
+          {
+            "id": 1,
+            "title": "professional-study-description.title1_1",
+            "shortDescription": "professional-study-description.shortDescription1_1"
+          },
+          {
+            "id": 2,
+            "title": "professional-study-description.title1_2",
+            "lists": [
+              "professional-study-description.lists1_2"
+            ]
+          },
+          {
+            "id": 3,
+            "title": "professional-study-description.title1_3",
+            "lists": [
+              "professional-study-description.lists1_3"
+            ]
+          },
+          {
+            "id": 4,
+            "title": "professional-study-description.title1_4",
+            "lists": [
+              "professional-study-description.lists1_4"
+            ]
+          },
+          {
+            "id": 5,
+            "title": "professional-study-description.title1_5",
+            "lists": [
+              "professional-study-description.lists1_5"
+            ]
+          },
+          {
+            "id": 6,
+            "title": "professional-study-description.title1_6",
+            "shortDescription": "professional-study-description.shortDescription1_6"
+          },
+          {
+            "id": 7,
+            "title": "professional-study-description.title1_7",
+            "lists": [
+              "professional-study-description.lists1_7_1",
+              "professional-study-description.lists1_7_2"
+            ]
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "categoryId": 2,
+        "content": [
+          {
+            "id": 1,
+            "title": "professional-study-description.title2_1",
+            "shortDescription": "professional-study-description.shortDescription2_1"
+          },
+          {
+            "id": 2,
+            "title": "professional-study-description.title2_2",
+            "lists": [
+              "professional-study-description.lists2_2"
+            ]
+          },
+          {
+            "id": 3,
+            "title": "professional-study-description.title2_3",
+            "lists": [
+              "professional-study-description.lists2_3"
+            ]
+          },
+          {
+            "id": 4,
+            "title": "professional-study-description.title2_4",
+            "lists": [
+              "professional-study-description.lists2_4"
+            ]
+          },
+          {
+            "id": 5,
+            "title": "professional-study-description.title2_5",
+            "lists": [
+              "professional-study-description.lists2_5"
+            ]
+          },
+          {
+            "id": 6,
+            "title": "professional-study-description.title2_6",
+            "shortDescription": "professional-study-description.shortDescription2_6"
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "categoryId": 3,
+        "content": [
+          {
+            "id": 1,
+            "title": "professional-study-description.title3_1",
+            "shortDescription": "professional-study-description.shortDescription3_1"
+          },
+          {
+            "id": 2,
+            "title": "professional-study-description.title3_2",
+            "lists": [
+              "professional-study-description.lists3_2_1",
+              "professional-study-description.lists3_2_2"
+            ]
+          },
+          {
+            "id": 3,
+            "title": "professional-study-description.title3_3",
+            "lists": [
+              "professional-study-description.lists3_3"
+            ]
+          },
+          {
+            "id": 4,
+            "title": "professional-study-description.title3_4",
+            "lists": [
+              "professional-study-description.lists3_4"
+            ]
+          },
+          {
+            "id": 5,
+            "title": "professional-study-description.title3_5",
+            "lists": [
+              "professional-study-description.lists3_5"
+            ]
+          },
+          {
+            "id": 6,
+            "title": "professional-study-description.title3_6",
+            "shortDescription": "professional-study-description.shortDescription3_6"
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "categoryId": 4,
+        "content": [
+          {
+            "id": 1,
+            "title": "professional-study-description.title4_1",
+            "shortDescription": "professional-study-description.shortDescription4_1"
+          },
+          {
+            "id": 2,
+            "title": "professional-study-description.title4_2",
+            "lists": [
+              "professional-study-description.lists4_2"
+            ]
+          },
+          {
+            "id": 3,
+            "title": "professional-study-description.title4_3",
+            "lists": [
+              "professional-study-description.lists4_3_1",
+              "professional-study-description.lists4_3_2"
+            ]
+          },
+          {
+            "id": 4,
+            "title": "professional-study-description.title4_4",
+            "lists": [
+              "professional-study-description.lists4_4"
+            ]
+          },
+          {
+            "id": 5,
+            "title": "professional-study-description.title4_5",
+            "lists": [
+              "professional-study-description.lists4_5"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "cass-paris": {
+    "category": [
+      {
+        "id": 1,
+        "icon": "../../../assets/images/paris-icon1.png",
+        "mainTitle": "cass-paris-category.mainTitle1",
+        "title": "cass-paris-category.title1",
+        "description": "cass-paris-category.description1"
+      },
+      {
+        "id": 2,
+        "icon": "../../../assets/images/paris-icon2.png",
+        "mainTitle": "cass-paris-category.mainTitle2",
+        "title": "cass-paris-category.title2",
+        "description": "cass-paris-category.description2"
+      },
+      {
+        "id": 3,
+        "icon": "../../../assets/images/paris-icon3.png",
+        "mainTitle": "cass-paris-category.mainTitle3",
+        "title": "cass-paris-category.title3",
+        "description": "cass-paris-category.description3"
+      },
+      {
+        "id": 4,
+        "icon": "../../../assets/images/paris-icon4.png",
+        "mainTitle": "cass-paris-category.mainTitle4",
+        "title": "cass-paris-category.title4",
+        "description": "cass-paris-category.description4"
+      }
+    ],
+    "description": [
+      {
+        "id": 1,
+        "categoryId": 1,
+        "content": [
+          {
+            "id": 1,
+            "title": "cass-paris-description.title1_1",
+            "shortDescription": "cass-paris-description.shortDescription1_1"
+          },
+          {
+            "id": 2,
+            "title": "cass-paris-description.title1_2",
+            "lists": [
+              "cass-paris-description.lists1_2"
+            ]
+          },
+          {
+            "id": 3,
+            "title": "cass-paris-description.title1_3",
+            "shortDescription": "cass-paris-description.shortDescription1_3"
+          },
+          {
+            "id": 4,
+            "title": "cass-paris-description.title1_4",
+            "shortDescription": "cass-paris-description.shortDescription1_4"
+          },
+          {
+            "id": 5,
+            "title": "cass-paris-description.title1_5",
+            "shortDescription": "cass-paris-description.shortDescription1_5"
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "categoryId": 2,
+        "content": [
+          {
+            "id": 1,
+            "title": "cass-paris-description.title2_1",
+            "shortDescription": "cass-paris-description.shortDescription2_1"
+          },
+          {
+            "id": 2,
+            "title": "cass-paris-description.title2_2",
+            "lists": [
+              "cass-paris-description.lists2_2"
+            ]
+          },
+          {
+            "id": 3,
+            "title": "cass-paris-description.title2_3",
+            "shortDescription": "cass-paris-description.shortDescription2_3"
+          },
+          {
+            "id": 4,
+            "title": "cass-paris-description.title2_4",
+            "shortDescription": "cass-paris-description.shortDescription2_4"
+          },
+          {
+            "id": 5,
+            "title": "cass-paris-description.title2_5",
+            "shortDescription": "cass-paris-description.shortDescription2_5"
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "categoryId": 3,
+        "content": [
+          {
+            "id": 1,
+            "title": "cass-paris-description.title3_1",
+            "shortDescription": "cass-paris-description.shortDescription3_1"
+          },
+          {
+            "id": 2,
+            "title": "cass-paris-description.title3_2",
+            "lists": [
+              "cass-paris-description.lists3_2_1",
+              "cass-paris-description.lists3_2_2",
+              "cass-paris-description.lists3_2_3"
+            ]
+          },
+          {
+            "id": 3,
+            "title": "cass-paris-description.title3_3",
+            "shortDescription": "cass-paris-description.shortDescription3_3"
+          },
+          {
+            "id": 4,
+            "title": "cass-paris-description.title3_4",
+            "shortDescription": "cass-paris-description.shortDescription3_4"
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "categoryId": 4,
+        "content": [
+          {
+            "id": 1,
+            "title": "cass-paris-description.title4_1",
+            "shortDescription": "cass-paris-description.shortDescription4_1"
+          },
+          {
+            "id": 2,
+            "title": "cass-paris-description.title4_2",
+            "lists": [
+              "cass-paris-description.lists4_2"
+            ]
+          },
+          {
+            "id": 3,
+            "title": "cass-paris-description.title4_3",
+            "shortDescription": "cass-paris-description.shortDescription4_3"
+          },
+          {
+            "id": 4,
+            "title": "cass-paris-description.title4_4",
+            "shortDescription": "cass-paris-description.shortDescription4_4"
+          }
+        ]
+      }
+    ]
+  },
+  "xp-how": {
+    "p": "xp-how.p",
+    "p2": "xp-how.p2",
+    "p3": "xp-how.p3"
+  },
+  "manegement-how": {
+    "p": "manegement-how.p",
+    "p2": "manegement-how.p2",
+    "p3": "manegement-how.p3"
+  },
+  "medicine-how": {
+    "p": "medicine-how.p",
+    "p2": "medicine-how.p2",
+    "p3": "medicine-how.p3"
+  },
+  "law-how": {
+    "p": "law-how.p",
+    "p2": "law-how.p2",
+    "p3": "law-how.p3"
+  },
+  "proff-how": {
+    "p": "proff-how.p",
+    "p2": "proff-how.p2",
+    "p3": "proff-how.p3"
+  },
+  "portsmouth-how": {
+    "p": "portsmouth-how.p",
+    "p2": "portsmouth-how.p2"
+  },
+  "doctoral-how": {
+    "p": "doctoral-how.p",
+    "p2": "doctoral-how.p2"
+  }
+}

@@ -1,0 +1,130 @@
+section {
+  display: flex;
+  flex-direction: column;
+  margin-top: 120px;
+  height: auto;
+}
+section .header {
+  width: 699px;
+  height: 120px;
+  margin: 0 auto;
+  text-align: center;
+  margin-bottom: 88px;
+}
+section .header h2 {
+  font-family: "Poppins";
+  font-weight: 700;
+  font-size: 48px;
+  line-height: 60px;
+  text-align: center;
+  color: #0e2a46;
+}
+section .main-block {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  align-items: center;
+  gap: 50px 24px;
+  width: 67%;
+  margin: 0 auto;
+  position: relative;
+  margin-top: 50px;
+}
+section .main-block span {
+  width: 166px;
+  height: 157px;
+  position: absolute;
+  background-image: url("../../../assets/images/home-academic-des.png");
+  z-index: -1;
+  top: 870px;
+  right: -30px;
+}
+section .how {
+  width: 835px;
+  margin: 100px auto 206px;
+}
+@media(max-width: 1793px) {
+  section .main-block span {
+    top: 960px;
+    right: -3%;
+  }
+}
+@media(max-width: 1327px) {
+  section .main-block span {
+    top: inherit;
+    bottom: -2.5%;
+  }
+
+}
+@media(max-width:900px) {
+  section .header {
+    margin-bottom: 50px;
+  }
+  section .header h2 {
+    font-size: 42px;
+  }
+  section .how {
+    margin-bottom: 150px;
+    width: 70%;
+  }
+}
+@media(max-width: 841px) {
+  section .main-block {
+    width: 85%;
+  }
+  section .main-block span {
+    right: -5%;
+  }
+}
+@media(max-width: 700px) {
+  section .header {
+    width: 100%;
+    height: auto;
+  }
+}
+@media(max-width: 664px) {
+  section .main-block {
+    width: 90%;
+  }
+}
+@media(max-width: 630px) {
+  section .main-block {
+    width: 85%;
+  }
+  section .main-block span {
+    display: none;
+  }
+}
+@media(max-width: 540px) {
+  section .header h2 {
+    font-size: 36px;
+  }
+}
+@media(max-width: 490px) {
+  section .header h2 {
+    font-size: 30px;
+  }
+  section .how {
+    width: 85%;
+    margin-bottom: 100px;
+  }
+}
+@media(max-width: 405px) {
+  section .how {
+    width: 95%;
+  }
+  section .header h2:lang(ru) {
+    font-size: 21px;
+    line-height: 41px;
+  }
+  section .header h2:lang(ger) {
+    font-size: 26px;
+    line-height: 36px;
+  }
+}
+@media(max-width: 335px) {
+  section .how {
+    width: 100%
+  }
+  
+}

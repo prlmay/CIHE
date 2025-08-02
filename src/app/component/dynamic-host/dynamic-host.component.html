@@ -1,0 +1,42 @@
+<div class="column">
+  <div class="title">
+    <h2>
+      {{ `${dynamicTitle}` | translate }}
+    </h2>
+  </div>
+  <div class="main1">
+    <app-main-content-form
+      *ngFor="let item of blocks1"
+      [blockData]="item"
+      [active]="item.id == id"
+      (click)="changeDescription(item.id)"
+    ></app-main-content-form>
+  </div>
+  <section class="main1-responsive">
+  <div class="flex">
+    <p-carousel
+    class="carousel"
+    [value]="blocks1"
+    [responsiveOptions]="responsiveOptions"
+    [circular]="false"
+    [showIndicators]="true"
+  >
+    <ng-template let-item #item>
+     <div class="width">
+      <app-main-content-form
+      [blockData]="item"
+      [active]="item.id == id"
+      (click)="changeDescription(item.id)"
+    ></app-main-content-form>
+     </div>
+    </ng-template>
+  </p-carousel>
+  </div>
+</section>
+  <div class="main2">
+    <app-main-content-block
+      *ngFor="let block of blocks2"
+      [blockData]="block"
+    ></app-main-content-block>
+  </div>
+</div>
